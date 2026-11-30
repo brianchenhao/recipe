@@ -12662,6 +12662,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "fudgy-chocolate-chickpea-brownies",
+      "title": "Fudgy Chocolate Chickpea Brownies",
+      "author": "",
+      "cat": "Cake",
+      "tags": [
+        "American",
+        "chickpea",
+        "chocolate",
+        "baked"
+      ],
+      "img": "images/fudgy-chocolate-chickpea-brownies-card.jpg",
+      "poster": "images/fudgy-chocolate-chickpea-brownies.jpg",
+      "ill": "ill-cake",
+      "badge": "New",
+      "featured": false,
+      "desc": "A healthier brownie made with chickpeas, with the same rich chocolate taste!",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes 9-12 brownies",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
