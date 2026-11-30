@@ -12695,6 +12695,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "chocolate-chickpea-pancake",
+      "title": "Chocolate Chickpea Pancake",
+      "author": "",
+      "cat": "Breakfast",
+      "tags": [
+        "healthy",
+        "chickpea",
+        "chocolate",
+        "pan-fried"
+      ],
+      "img": "images/chocolate-chickpea-pancake-card.jpg",
+      "poster": "images/chocolate-chickpea-pancake.jpg",
+      "ill": "ill-pan",
+      "badge": "New",
+      "featured": false,
+      "desc": "A healthy fudgy pancake made with chickpeas and rich chocolate.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes about 6 small pancakes",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
