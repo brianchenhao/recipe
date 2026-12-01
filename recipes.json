@@ -12728,6 +12728,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "chocolate-chickpea-waffle",
+      "title": "Chocolate Chickpea Waffle",
+      "author": "",
+      "cat": "Breakfast",
+      "tags": [
+        "healthy",
+        "chickpea",
+        "chocolate",
+        "waffle"
+      ],
+      "img": "images/chocolate-chickpea-waffle-card.jpg",
+      "poster": "images/chocolate-chickpea-waffle.jpg",
+      "ill": "ill-bread",
+      "badge": "New",
+      "featured": false,
+      "desc": "A quick and healthy waffle made with chickpeas and rich chocolate!",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes about 4 waffles",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
