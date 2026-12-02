@@ -12794,6 +12794,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "clear-soup-kueh-teow",
+      "title": "Clear Soup Kueh Teow",
+      "author": "",
+      "cat": "Noodles",
+      "tags": [
+        "Malaysian",
+        "Rice Noodles",
+        "Chicken",
+        "Clear Soup"
+      ],
+      "img": "images/clear-soup-kueh-teow-card.jpg",
+      "poster": "images/clear-soup-kueh-teow.jpg",
+      "ill": "ill-noodles",
+      "badge": "New",
+      "featured": false,
+      "desc": "A simple, light and flavourful rice noodle soup with a clear, fragrant broth.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Serves 2–3",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
