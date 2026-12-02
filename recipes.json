@@ -12761,6 +12761,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "fresh-popiah",
+      "title": "Fresh Popiah",
+      "author": "",
+      "cat": "Salad",
+      "tags": [
+        "Malaysian",
+        "jicama",
+        "vegetables",
+        "fresh roll"
+      ],
+      "img": "images/fresh-popiah-card.jpg",
+      "poster": "images/fresh-popiah.jpg",
+      "ill": "ill-salad",
+      "badge": "New",
+      "featured": false,
+      "desc": "A light and flavourful Malaysian-style roll with crunchy vegetables, savoury filling, and a sweet-spicy sauce.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes 8-10 rolls",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
