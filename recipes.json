@@ -12827,6 +12827,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "sweet-potato-jam",
+      "title": "Sweet Potato Jam",
+      "author": "",
+      "cat": "Sides & Sauces",
+      "tags": [
+        "homemade",
+        "sweet potato",
+        "stovetop",
+        "spread"
+      ],
+      "img": "images/sweet-potato-jam-card.jpg",
+      "poster": "images/sweet-potato-jam.jpg",
+      "ill": "ill-jar",
+      "badge": "New",
+      "featured": false,
+      "desc": "A smooth, creamy and flavourful jam made with real sweet potatoes.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes about 1½–2 cups",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
