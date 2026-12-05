@@ -12860,6 +12860,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "sweet-potato-tang-sui",
+      "title": "Sweet Potato Tang Sui",
+      "author": "",
+      "cat": "Dessert",
+      "tags": [
+        "Chinese",
+        "sweet potato",
+        "ginger",
+        "simmered"
+      ],
+      "img": "images/sweet-potato-tang-sui-card.jpg",
+      "poster": "images/sweet-potato-tang-sui.jpg",
+      "ill": "ill-bowl",
+      "badge": "New",
+      "featured": false,
+      "desc": "A warm, comforting and naturally sweet Chinese dessert made with soft sweet potatoes in a fragrant ginger syrup.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Serves 4",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
