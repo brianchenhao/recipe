@@ -12926,6 +12926,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "sourdough-waffles",
+      "title": "Sourdough Waffles",
+      "author": "",
+      "cat": "Breakfast",
+      "tags": [
+        "American",
+        "sourdough",
+        "waffle-iron",
+        "fermented"
+      ],
+      "img": "images/sourdough-waffles-card.jpg",
+      "poster": "images/sourdough-waffles.jpg",
+      "ill": "ill-grill",
+      "badge": "New",
+      "featured": false,
+      "desc": "Golden, crisp waffles with a light, fluffy center and a subtle sourdough tang.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes 4-6 waffles",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
