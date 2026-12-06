@@ -12893,6 +12893,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "chocolate-butter-cookies",
+      "title": "Chocolate Butter Cookies",
+      "author": "",
+      "cat": "Dessert",
+      "tags": [
+        "Western",
+        "chocolate",
+        "butter",
+        "baked"
+      ],
+      "img": "images/chocolate-butter-cookies-card.jpg",
+      "poster": "images/chocolate-butter-cookies.jpg",
+      "ill": "ill-cake",
+      "badge": "New",
+      "featured": false,
+      "desc": "A classic buttery cookie with a rich chocolate flavour, crumbly texture and melt-in-your-mouth taste.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes about 28-32 cookies",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
