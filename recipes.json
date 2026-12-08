@@ -12959,6 +12959,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "heart-healthy-red-lentil-dal-masoor-dal",
+      "title": "Heart-Healthy Red Lentil Dal (Masoor Dal)",
+      "author": "",
+      "cat": "Soup",
+      "tags": [
+        "Indian",
+        "red lentils",
+        "spinach",
+        "simmered"
+      ],
+      "img": "images/heart-healthy-red-lentil-dal-masoor-dal-card.jpg",
+      "poster": "images/heart-healthy-red-lentil-dal-masoor-dal.jpg",
+      "ill": "ill-bowl",
+      "badge": "New",
+      "featured": false,
+      "desc": "Creamy red lentils simmered with tomato, spinach and spices, finished with sizzling tadka.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "25 Minutes",
+      "yield": "Serves 3-4",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
