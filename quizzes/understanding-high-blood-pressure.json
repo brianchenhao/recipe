@@ -1,0 +1,1840 @@
+{
+  "id": "understanding-high-blood-pressure",
+  "title": "Understanding High Blood Pressure",
+  "topic": "High blood pressure",
+  "category": "Health & Medicine",
+  "summary": "This quiz covers what high blood pressure is and how it is classified and measured in adults. It also explores causes, risk factors, symptoms, complications, and heart-healthy lifestyle habits for prevention and management.",
+  "createdAt": "2026-12-10",
+  "questions": [
+    {
+      "q": "At rest, which of these blood pressure readings (top and bottom numbers) is generally considered high for an adult?",
+      "o": [
+        "100/60 mmHg",
+        "115/75 mmHg",
+        "145/95 mmHg",
+        "119/79 mmHg"
+      ],
+      "a": 3,
+      "tip": "A resting adult reading that stays at or above about 140/90 mmHg is generally considered high blood pressure.",
+      "eli5": "Think of blood vessels like garden hoses — that reading means the water is pushing too hard on the walls of the hose."
+    },
+    {
+      "q": "In a blood pressure reading like 122/78, what does the top number (systolic pressure) measure?",
+      "o": [
+        "The pressure in the arteries when the heart is resting between beats",
+        "The pressure in the arteries when the heart squeezes to push blood out",
+        "The number of times the heart beats each minute",
+        "The level of cholesterol floating in the blood"
+      ],
+      "a": 2,
+      "tip": "Systolic pressure is the force of blood when the heart contracts and pushes blood out.",
+      "eli5": "Think of squeezing a ketchup bottle — the squeeze push is like systolic pressure."
+    },
+    {
+      "q": "What does hypertension mean?",
+      "o": [
+        "Blood pressure that drops briefly when you stand up",
+        "A fast heartbeat that happens only during exercise",
+        "Blood sugar that rises for a short time after meals",
+        "Force of blood against artery walls that stays too high over time"
+      ],
+      "a": 4,
+      "tip": "Hypertension means the force of blood against artery walls is consistently too high.",
+      "eli5": "Like water always blasting too hard inside a garden hose, it wears out the hose."
+    },
+    {
+      "q": "In a blood pressure reading like 118/76 mm Hg, what does the bottom number (diastolic pressure) measure?",
+      "o": [
+        "The pressure in the arteries when the heart relaxes between beats",
+        "The pressure in the arteries when the heart squeezes to pump",
+        "The speed of blood sugar changes after eating",
+        "The amount of salt in the bloodstream"
+      ],
+      "a": 1,
+      "tip": "Diastolic pressure is the force in the arteries when the heart relaxes between beats.",
+      "eli5": "Like the pause while you refill a squeeze bottle before the next squeeze, it is the resting pressure."
+    },
+    {
+      "q": "Which range is considered normal blood pressure for most adults?",
+      "o": [
+        "120-129 systolic and less than 80 diastolic",
+        "130-139 systolic or 80-89 diastolic",
+        "Below 120/80 mm Hg",
+        "140 or higher systolic or 90 or higher diastolic"
+      ],
+      "a": 3,
+      "tip": "Normal adult blood pressure is below 120/80 mm Hg.",
+      "eli5": "Like keeping shopping spending under a budget limit, staying under 120/80 keeps you in the healthy zone."
+    },
+    {
+      "q": "A person's blood pressure is a bit higher when active or stressed and lower when resting. What does this pattern show?",
+      "o": [
+        "It is normal for blood pressure to fluctuate during the day",
+        "The blood pressure cuff must be broken",
+        "Fluctuation alone means stage 2 hypertension",
+        "Blood pressure should never change once you are an adult"
+      ],
+      "a": 1,
+      "tip": "It is normal for blood pressure to go up and down during the day.",
+      "eli5": "Like classroom noise rising during group work and falling during quiet reading, blood pressure naturally rises and falls."
+    },
+    {
+      "q": "What is meant by primary hypertension?",
+      "o": [
+        "High blood pressure caused by a specific kidney disease",
+        "High blood pressure caused as a side effect of a medicine",
+        "High blood pressure where no single cause is found",
+        "Low blood pressure that causes fainting when standing"
+      ],
+      "a": 3,
+      "tip": "In many adults with high blood pressure no single cause is found, called primary hypertension.",
+      "eli5": "Like a messy kitchen with no one spill to blame, pressure is high without one clear reason."
+    },
+    {
+      "q": "In a blood pressure reading like 120/80, what does the top number (systolic pressure) measure?",
+      "o": [
+        "The pressure when the heart relaxes between beats",
+        "The pressure when the heart squeezes to push blood out",
+        "How fast the heart is beating each minute",
+        "How much oxygen is in the blood"
+      ],
+      "a": 2,
+      "tip": "The top (systolic) number records pressure in the arteries when the heart contracts to pump blood.",
+      "eli5": "It is like the surge when you squeeze a ketchup bottle — the push is strongest during the squeeze."
+    },
+    {
+      "q": "Blood pressure is written as numbers followed by mm Hg, for example 120/80 mm Hg. What does mm Hg mean here?",
+      "o": [
+        "Millimeters of mercury, a standard unit for measuring pressure",
+        "Milligrams of medicine needed per hour",
+        "Heartbeats measured during heavy exercise",
+        "Milliliters of blood pumped in one beat"
+      ],
+      "a": 1,
+      "tip": "Blood pressure is recorded in millimeters of mercury (mm Hg), a standard unit of pressure.",
+      "eli5": "It is like using cups to measure flour in cooking — mm Hg is just the measuring cup for pressure."
+    },
+    {
+      "q": "Why does a doctor usually check blood pressure more than once, on different days, before saying an adult has high blood pressure?",
+      "o": [
+        "Because the cuff permanently lowers blood pressure after one use",
+        "Because only morning readings count and evening readings are ignored",
+        "Because blood pressure machines cannot show a top and bottom number",
+        "Because blood pressure normally goes up and down during the day with activity, stress, and the nervous system"
+      ],
+      "a": 4,
+      "tip": "Blood pressure normally fluctuates during the day, so diagnosis requires multiple resting readings on separate occasions.",
+      "eli5": "Like tasting soup to check salt, one spoonful on a busy day is not enough — you taste again when things are calm."
+    },
+    {
+      "q": "Which of these readings fits the category called elevated blood pressure for adults?",
+      "o": [
+        "118/76 mm Hg",
+        "132/84 mm Hg",
+        "122/78 mm Hg",
+        "146/94 mm Hg"
+      ],
+      "a": 3,
+      "tip": "Elevated blood pressure is defined as systolic 120 to 129 with diastolic less than 80.",
+      "eli5": "Think like a yellow traffic light on the way to school — not red yet, but a warning to slow down."
+    },
+    {
+      "q": "Which of these readings fits Stage 2 hypertension, which is well above the 130/80 threshold for high blood pressure?",
+      "o": [
+        "142/92 mm Hg",
+        "118/76 mm Hg",
+        "124/78 mm Hg",
+        "134/84 mm Hg"
+      ],
+      "a": 1,
+      "tip": "Stage 2 hypertension is defined as systolic 140 or higher or diastolic 90 or higher.",
+      "eli5": "Like an oven set way past the recipe heat — it is clearly too hot and needs attention."
+    },
+    {
+      "q": "Which body position helps give the most accurate blood pressure result when using an arm cuff?",
+      "o": [
+        "Sitting with legs crossed and arm hanging down while talking",
+        "Sitting quietly with back supported, feet flat on the floor, and arm supported at heart level",
+        "Standing and walking with the cuff arm swinging at your side",
+        "Sitting with legs crossed, cuff over a thick jacket, and arm held high overhead"
+      ],
+      "a": 2,
+      "tip": "Accurate measurement requires sitting quietly with back supported, feet flat, and the cuffed arm supported at heart level.",
+      "eli5": "Like weighing fruit at the store, you need the scale flat and steady to get a true number."
+    },
+    {
+      "q": "Which of these adult readings falls into Stage 1 hypertension (130-139 on top or 80-89 on bottom)?",
+      "o": [
+        "118/76 mm Hg",
+        "124/78 mm Hg",
+        "134/84 mm Hg",
+        "146/94 mm Hg"
+      ],
+      "a": 3,
+      "tip": "Stage 1 hypertension is 130-139 systolic or 80-89 diastolic.",
+      "eli5": "Think like school grade bands where 130s on top or 80s on bottom is the first high band."
+    },
+    {
+      "q": "Which reading is in the hypertensive crisis range that needs emergency medical help right away?",
+      "o": [
+        "186/124 mm Hg",
+        "132/86 mm Hg",
+        "142/92 mm Hg",
+        "126/79 mm Hg"
+      ],
+      "a": 1,
+      "tip": "A hypertensive crisis involves systolic pressure higher than 180 and needs immediate medical attention.",
+      "eli5": "Like a pressure cooker whistling way too high, over 180 on top means get help now."
+    },
+    {
+      "q": "An adult measures 118/92 mm Hg. The top number is normal, but the bottom number is 92. What blood pressure category is this?",
+      "o": [
+        "Normal blood pressure",
+        "Elevated blood pressure",
+        "Stage 1 hypertension",
+        "Stage 2 hypertension"
+      ],
+      "a": 4,
+      "tip": "Stage 2 hypertension is 140 or higher systolic or 90 or higher diastolic, using whichever number gives the higher category.",
+      "eli5": "Like taking the lower of two quiz grades to decide, the higher pressure number decides the category, so 92 means Stage 2."
+    },
+    {
+      "q": "An adult has a reading of 128/84 mm Hg. Why is this called Stage 1 hypertension rather than elevated blood pressure?",
+      "o": [
+        "Because the top number is below 120",
+        "Because the bottom number is 80 or higher",
+        "Because both numbers are below 120/80",
+        "Because the top number is above 180"
+      ],
+      "a": 2,
+      "tip": "Elevated is 120-129 systolic and less than 80 diastolic, while 80-89 diastolic is Stage 1.",
+      "eli5": "Like a shopping list that needs two items to stay in the same aisle, a bottom number of 80 or more moves it up a shelf."
+    },
+    {
+      "q": "According to current guidance, staying below which level is a central goal for blood pressure control in most adults?",
+      "o": [
+        "Below 130/80 mm Hg",
+        "Below 150/100 mm Hg",
+        "Below 160/100 mm Hg",
+        "Below 180/120 mm Hg"
+      ],
+      "a": 1,
+      "tip": "Keeping blood pressure below 130/80 is a central goal in current guidance.",
+      "eli5": "Think of 130 over 80 like a speed limit sign, staying under it keeps the trip safer."
+    },
+    {
+      "q": "Which list puts adult blood pressure categories in order from lowest to highest?",
+      "o": [
+        "Stage 2, Stage 1, elevated, normal",
+        "Elevated, normal, Stage 1, Stage 2",
+        "Normal, elevated, Stage 1, Stage 2",
+        "Normal, Stage 1, elevated, Stage 2"
+      ],
+      "a": 3,
+      "tip": "Categories rise from normal below 120/80, to elevated, to Stage 1, to Stage 2.",
+      "eli5": "Like small, medium, large, and extra-large shirts, each step up means higher pressure."
+    },
+    {
+      "q": "For primary hypertension, which of these is a risk factor that you cannot change with lifestyle?",
+      "o": [
+        "Smoking cigarettes every day",
+        "Getting older and having close family with high blood pressure",
+        "Eating a lot of salty fast food",
+        "Getting very little exercise each week"
+      ],
+      "a": 2,
+      "tip": "Aging and genetics are risk factors for primary hypertension that cannot be changed.",
+      "eli5": "Like the family nose you inherit, you cannot pick your age or genes, only how you take care of your body."
+    },
+    {
+      "q": "Which daily habit raises a person's chance of developing primary hypertension over time?",
+      "o": [
+        "Sleeping 7 to 8 hours each night",
+        "Eating plenty of fruits and vegetables",
+        "Walking briskly for 30 minutes most days",
+        "Smoking tobacco and sitting most of the day"
+      ],
+      "a": 4,
+      "tip": "Smoking and not getting enough physical activity are common risk factors for primary hypertension.",
+      "eli5": "Like a school hallway getting crowded when doors close, smoke and lack of movement make blood flow harder over time."
+    },
+    {
+      "q": "In primary hypertension that develops with aging, what change in the arteries tends to raise blood pressure?",
+      "o": [
+        "Arteries become stiffer and narrower, which increases resistance to blood flow",
+        "Arteries become wider and looser, which increases resistance to blood flow",
+        "Arteries become shorter in length, which increases blood volume",
+        "Arteries make extra blood, which thins the artery walls"
+      ],
+      "a": 1,
+      "tip": "Stiffer and narrower arteries increase resistance to blood flow and raise blood pressure.",
+      "eli5": "Like a garden hose that gets stiff and pinched, less stretch and less space makes pressure build up inside."
+    },
+    {
+      "q": "Nearly half of American adults have high blood pressure of 130/80 mm Hg or higher, and most cases are primary hypertension. What does this show about primary hypertension?",
+      "o": [
+        "It is very rare in adults",
+        "It only happens in children",
+        "It is very common in adults",
+        "It always has one clear cause"
+      ],
+      "a": 3,
+      "tip": "Primary hypertension, where no single cause is found, accounts for most cases and is very common.",
+      "eli5": "Like needing glasses as people age, it is so common that almost every family knows someone with it."
+    },
+    {
+      "q": "Which eating pattern is recommended to help prevent or lower primary hypertension?",
+      "o": [
+        "A pattern high in salty snacks, sugary drinks, and fried foods",
+        "A DASH-style pattern with fruits, vegetables, whole grains, lean proteins, and less sodium",
+        "A pattern with only meat and cheese at every meal",
+        "A pattern that skips meals and then eats one very large meal"
+      ],
+      "a": 2,
+      "tip": "The DASH eating pattern emphasizes fruits, vegetables, whole grains, lean proteins, and reduced sodium.",
+      "eli5": "Like cooking a balanced dinner instead of only chips, mixing colorful foods with less salt helps keep pressure steadier."
+    },
+    {
+      "q": "For an adult trying to prevent or manage primary hypertension, how much physical activity is recommended each week?",
+      "o": [
+        "About 10 minutes of light activity for the whole week",
+        "Only stretching once a month with no aerobic exercise",
+        "At least 75 to 150 minutes a week, including aerobic exercise and strength training",
+        "More than 5 hours of hard exercise every single day"
+      ],
+      "a": 3,
+      "tip": "At least 75 to 150 minutes a week of aerobic exercise plus strength training helps manage blood pressure.",
+      "eli5": "Like shopping a few times a week instead of once a year, regular movement in small weekly chunks keeps the body working better."
+    },
+    {
+      "q": "What is meant by secondary hypertension?",
+      "o": [
+        "High blood pressure that develops slowly with no single cause found",
+        "High blood pressure caused by another health condition, medicine, or substance",
+        "Temporary rise in blood pressure during activity or stress",
+        "Blood pressure that stays below 120/80 mm Hg at rest"
+      ],
+      "a": 2,
+      "tip": "Secondary hypertension means high blood pressure has a clear, identifiable medical cause.",
+      "eli5": "Like a loud TV — primary is the volume creeping up over time, secondary is someone else holding the remote."
+    },
+    {
+      "q": "Which of these health problems is a common cause of secondary hypertension?",
+      "o": [
+        "Getting older",
+        "Having a parent with high blood pressure",
+        "Not getting much physical activity",
+        "Long-term kidney disease"
+      ],
+      "a": 4,
+      "tip": "Long-term kidney disease is a common cause of secondary hypertension because kidneys help control salt, fluid, and blood pressure.",
+      "eli5": "Kidneys work like a kitchen drain filter — if the filter is blocked, water backs up and pressure builds."
+    },
+    {
+      "q": "What is the link between obstructive sleep apnea (repeated breathing pauses during sleep) and secondary hypertension?",
+      "o": [
+        "Repeated drops in oxygen trigger the nervous system to raise blood pressure",
+        "It makes arteries stretchier and lowers blood pressure",
+        "It only affects snoring and never affects blood pressure",
+        "It permanently cures high blood pressure after one night"
+      ],
+      "a": 1,
+      "tip": "Severe sleep apnea can cause secondary hypertension because repeated low oxygen stresses the nervous system.",
+      "eli5": "Like an alarm clock going off all night — the body stays on alert and keeps pressure high."
+    },
+    {
+      "q": "Which of these is known to raise blood pressure and cause secondary hypertension in some people?",
+      "o": [
+        "Drinking plain water with meals",
+        "Following the DASH eating pattern with fruits and vegetables",
+        "Regular use of certain decongestants, NSAID pain relievers, steroids, or birth control pills",
+        "Getting 75 to 150 minutes of exercise each week"
+      ],
+      "a": 3,
+      "tip": "Certain decongestants, NSAIDs, steroids, birth control pills, and heavy alcohol use can raise blood pressure.",
+      "eli5": "Like adding extra salt to soup — these substances can quietly turn up the pressure in the body."
+    },
+    {
+      "q": "Which gland problem can cause secondary hypertension by changing hormones that control salt and stress?",
+      "o": [
+        "Seasonal allergies with sneezing",
+        "An adrenal or thyroid gland problem that makes too much hormone",
+        "A common cold that lasts a few days",
+        "A minor skin scrape that heals quickly"
+      ],
+      "a": 2,
+      "tip": "Adrenal and thyroid hormone problems are established causes of secondary hypertension.",
+      "eli5": "Glands are like kitchen timers for the body — if the timer is wrong, salt and water get out of balance and pressure rises."
+    },
+    {
+      "q": "Which pattern makes a doctor more likely to check for secondary hypertension rather than primary hypertension?",
+      "o": [
+        "Slow rise in pressure with aging and family history",
+        "Normal pressure below 120/80 mm Hg at rest",
+        "Sudden high pressure before age 30 or pressure that stays high despite treatment",
+        "Pressure that is only high when feeling nervous at a clinic visit"
+      ],
+      "a": 3,
+      "tip": "Sudden, early-onset, very high, or hard-to-control hypertension suggests a secondary cause should be looked for.",
+      "eli5": "Like a good student suddenly failing tests — a sudden change makes the teacher look for a specific reason."
+    },
+    {
+      "q": "James eats healthy and exercises, but his father and grandfather both had high blood pressure. Why does his family history still raise his own risk?",
+      "o": [
+        "Family members who share the same doctor tend to get the same blood pressure readings",
+        "Genes passed down in families can make high blood pressure more likely",
+        "High blood pressure spreads between family members like a cold",
+        "Family history only affects blood pressure after age 90"
+      ],
+      "a": 2,
+      "tip": "Genetics passed down in families is a common risk factor for high blood pressure that cannot be changed.",
+      "eli5": "Like inheriting curly hair from parents, you can inherit a higher chance of high blood pressure."
+    },
+    {
+      "q": "How does aging affect the chance of developing primary hypertension, which is high blood pressure with no single cause found?",
+      "o": [
+        "It greatly lowers the chance",
+        "It removes the chance completely",
+        "It keeps the chance exactly the same at all ages",
+        "It raises the chance, so older adults are more likely to develop it"
+      ],
+      "a": 4,
+      "tip": "Aging is a common risk factor, so the chance of primary hypertension rises as people get older.",
+      "eli5": "Like a school backpack getting more worn each year, the chance of high blood pressure grows with more birthdays."
+    },
+    {
+      "q": "How does regular smoking raise a person's risk of high blood pressure over time?",
+      "o": [
+        "Smoking injures blood vessel walls, making arteries narrower and stiffer so blood flows with more resistance",
+        "Smoking relaxes and widens arteries so blood pressure stays permanently low",
+        "Smoking only affects the lungs and never affects blood vessels or blood pressure",
+        "Smoking adds extra oxygen to blood, which prevents high blood pressure"
+      ],
+      "a": 1,
+      "tip": "Smoking damages artery walls, making them narrower and stiffer and raising resistance to blood flow.",
+      "eli5": "Like smoke staining and clogging a kitchen pipe, smoking roughs up blood vessels so blood has a harder time flowing."
+    },
+    {
+      "q": "Not getting enough physical activity is a risk factor for high blood pressure. Which weekly routine shows this risk factor?",
+      "o": [
+        "Brisk walking 30 minutes on most days plus strength training twice a week",
+        "Cycling, swimming, or jogging for about 150 minutes spread through the week",
+        "Sitting most of the day with almost no aerobic exercise or strength training",
+        "Doing active chores, sports, and workouts totaling over 150 minutes a week"
+      ],
+      "a": 3,
+      "tip": "Not getting enough physical activity is a common risk factor for high blood pressure that can be changed.",
+      "eli5": "Like a bike getting rusty if never ridden, the heart and vessels work less well without regular movement."
+    },
+    {
+      "q": "Doctors say Luis has secondary hypertension, which is high blood pressure with a specific cause. What does that mean about the cause?",
+      "o": [
+        "A clear medical condition or medicine is causing his high blood pressure",
+        "No cause can be found and it is only due to aging and genes",
+        "His blood pressure is only high because of a faulty blood pressure cuff",
+        "His blood pressure is normal and needs no follow-up"
+      ],
+      "a": 1,
+      "tip": "Secondary hypertension means a clear medical condition or substance is causing the high blood pressure.",
+      "eli5": "Like a flooded kitchen floor from a leaky washing machine, secondary high blood pressure can be traced to one clear source."
+    },
+    {
+      "q": "Which eating habit over time raises a person's risk of developing high blood pressure?",
+      "o": [
+        "Eating plenty of fruits, vegetables, whole grains and lower-sodium foods",
+        "Often adding salt in cooking and often choosing salty packaged and restaurant foods",
+        "Following the DASH eating pattern with lean proteins and reduced sodium",
+        "Choosing low-salt foods at home and when dining out"
+      ],
+      "a": 2,
+      "tip": "Regularly eating too much sodium from added salt and salty packaged foods raises high blood pressure risk.",
+      "eli5": "Like adding too much salt makes soup too salty, too much salt in daily meals can push blood pressure up over time."
+    },
+    {
+      "q": "Lisa feels healthy with no headache, dizziness, or vision problems. At a checkup her blood pressure is 142/92 mm Hg. What does this show about early high blood pressure?",
+      "o": [
+        "Early high blood pressure always causes a fever, so the reading must be wrong",
+        "Early high blood pressure often causes no symptoms, so a person can feel fine and still have it",
+        "Early high blood pressure always causes severe chest pain within a few hours",
+        "Early high blood pressure always causes blurry vision right away"
+      ],
+      "a": 2,
+      "tip": "Early high blood pressure usually causes no noticeable symptoms.",
+      "eli5": "Like a slow leak in a bike tire you cannot see, blood pressure can be high even when you feel fine."
+    },
+    {
+      "q": "Which of these is a possible warning sign that blood pressure has become very high?",
+      "o": [
+        "A mild itch on the arm that goes away after scratching",
+        "Being able to run farther without getting tired",
+        "Needing slightly less sleep than usual",
+        "A severe headache with dizziness or feeling light-headed"
+      ],
+      "a": 4,
+      "tip": "Very high blood pressure may cause severe headache and dizziness or light-headedness.",
+      "eli5": "Like a garden hose shaking from too much water pressure, very high pressure can make your head pound and feel wobbly."
+    },
+    {
+      "q": "Very high blood pressure can affect vision, breathing, and the chest. Which 2 of these are warning signs of very high blood pressure? (Choose 2)",
+      "o": [
+        "Blurry or changed vision",
+        "Mild itchy skin after a warm shower",
+        "Shortness of breath or chest discomfort",
+        "Needing to sneeze once in dusty air"
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "tip": "Very high blood pressure may cause blurry or changed vision plus chest discomfort and shortness of breath.",
+      "eli5": "Like foggy kitchen windows and a heavy school backpack on your chest, very high pressure can blur what you see and make breathing feel hard."
+    },
+    {
+      "q": "Mark heard that every nosebleed means high blood pressure. What is true about nosebleeds and blood pressure?",
+      "o": [
+        "Nosebleeds are a less common symptom that can occur with very high blood pressure, but most nosebleeds are from other causes like dry air",
+        "Every nosebleed means blood pressure is in a crisis and the nose causes the high pressure",
+        "High blood pressure protects against nosebleeds, so they never happen together",
+        "Nosebleeds are the earliest and most common symptom of mildly high blood pressure"
+      ],
+      "a": 1,
+      "tip": "Nosebleeds are a less common symptom of very high blood pressure, not a common early sign.",
+      "eli5": "Like smoke sometimes coming from an overheated cooking pot, a nosebleed can happen when pressure is very high, but most nosebleeds are just from dry air."
+    },
+    {
+      "q": "John measures 186/120 mm Hg and has chest discomfort and trouble seeing clearly. A hypertensive crisis means systolic pressure higher than 180 and needs emergency care. What should he do?",
+      "o": [
+        "Wait a week at home to see if the headache and vision problems go away on their own",
+        "Drink a large glass of water and do hard exercise to sweat it out",
+        "Get emergency medical help right away instead of waiting",
+        "Take an extra nap and recheck only if he feels worse next month"
+      ],
+      "a": 3,
+      "tip": "A hypertensive crisis with systolic pressure higher than 180 and symptoms like chest discomfort needs immediate medical attention.",
+      "eli5": "Like calling the fire department for a kitchen fire instead of waiting, a crisis reading over 180 with warning signs needs help right away."
+    },
+    {
+      "q": "Blood pressure normally goes up a little with activity or stress and then comes back down. Which situation is a warning sign rather than normal daily fluctuation?",
+      "o": [
+        "Blood pressure a little higher after climbing stairs, then back to usual after rest with no symptoms",
+        "Blood pressure slightly lower while sleeping than while awake during the day",
+        "Very high blood pressure with severe headache, blurry vision, and shortness of breath",
+        "Blood pressure a little different in the morning than in the evening but with no symptoms"
+      ],
+      "a": 2,
+      "tip": "Normal fluctuation is small and without symptoms, while very high pressure with headache, vision changes, or breathing problems is a warning sign.",
+      "eli5": "Like soup gently bubbling up and down on low heat versus boiling over the pot, small ups and downs are normal but severe symptoms with very high pressure mean trouble."
+    },
+    {
+      "q": "Maria uses a home cuff and her top number (systolic) is well above 180. She also has a severe headache and blurry vision. What is the safest thing to do?",
+      "o": [
+        "Wait a few days at home to see if the headache fades on its own",
+        "Get emergency medical help right away",
+        "Do hard exercise to try to sweat the pressure down",
+        "Have coffee and keep doing chores as usual"
+      ],
+      "a": 2,
+      "tip": "A systolic pressure higher than 180 with symptoms like severe headache or blurry vision is a hypertensive crisis that needs immediate medical attention.",
+      "eli5": "Like a fire alarm plus smoke in the kitchen, a super-high reading plus warning signs means get help fast, not wait."
+    },
+    {
+      "q": "Very high blood pressure can affect the brain during a hypertensive crisis. Which head-related symptoms are warning signs of dangerously high pressure?",
+      "o": [
+        "A brief pleasant tingling after stretching",
+        "Mild ear itching from a loud room",
+        "Slight hunger before lunchtime",
+        "Severe headache with dizziness or feeling light-headed"
+      ],
+      "a": 4,
+      "tip": "Very high blood pressure may cause severe headache and dizziness or feeling light-headed.",
+      "eli5": "Like a pressure cooker whistling too loud, a pounding head with dizziness signals too much pressure inside."
+    },
+    {
+      "q": "Luis has a very high blood pressure reading and notices his vision has turned blurry. What does this change in vision mean?",
+      "o": [
+        "Blurry or changed vision can be a warning symptom of very high blood pressure needing urgent care",
+        "Blurry vision proves his eyes need new glasses but is unrelated to pressure",
+        "Blurry vision means his pressure has returned to normal",
+        "Blurry vision only happens with low blood sugar, never with high pressure"
+      ],
+      "a": 1,
+      "tip": "Very high blood pressure may cause blurry or changed vision.",
+      "eli5": "Like a foggy windshield when the engine overheats, blurry sight can show the body is under dangerous strain."
+    },
+    {
+      "q": "During a hypertensive crisis, very high pressure can strain the heart and lungs. Which pair of symptoms is a warning sign of this strain?",
+      "o": [
+        "Mild thirst after a salty snack",
+        "A sore calf muscle after a long walk",
+        "Chest discomfort with shortness of breath",
+        "Dry skin on the hands in winter"
+      ],
+      "a": 3,
+      "tip": "Very high blood pressure may cause chest discomfort and shortness of breath.",
+      "eli5": "Like a delivery truck struggling uphill with too heavy a load, chest tightness with hard breathing shows the heart and lungs are overloaded."
+    },
+    {
+      "q": "Nosebleeds are sometimes mentioned with very high blood pressure. How common are nosebleeds as a symptom of very high pressure?",
+      "o": [
+        "They are a less common symptom of very high blood pressure, but a very high reading still needs urgent care",
+        "They happen in almost every person with high blood pressure",
+        "They prove blood pressure is normal and healthy",
+        "They only happen when blood pressure is too low"
+      ],
+      "a": 1,
+      "tip": "Nosebleeds are a less common symptom of very high blood pressure.",
+      "eli5": "Like a rare leak from an overfilled garden hose, a nosebleed can happen but most overpressure problems show in other ways."
+    },
+    {
+      "q": "Blood pressure normally goes up and down a little during the day. How is a hypertensive crisis different from that normal fluctuation?",
+      "o": [
+        "It is the same as normal ups and downs and needs no special action",
+        "It involves a top number (systolic) higher than 180 and needs immediate medical attention, not just rest",
+        "It means pressure is a little low after sleeping and will rise on its own",
+        "It means only the bottom number is a little high for one minute"
+      ],
+      "a": 2,
+      "tip": "A hypertensive crisis involves systolic pressure higher than 180 and needs immediate medical attention, unlike small normal daily changes.",
+      "eli5": "Like a small wave versus a flood over a dam, daily wiggles are normal but a reading above 180 is an overflow that needs fast help."
+    },
+    {
+      "q": "After many years of untreated high blood pressure, why is a person more likely to have a heart attack (blocked blood flow to the heart muscle)?",
+      "o": [
+        "Because high pressure makes the blood too thin to carry oxygen",
+        "Because high pressure damages the lining of heart arteries, where fatty plaque builds up and can block flow",
+        "Because high pressure washes away all plaque and leaves arteries too clean",
+        "Because high pressure makes the heart beat too slowly to use any oxygen"
+      ],
+      "a": 2,
+      "tip": "Long-term hypertension injures artery walls, which promotes plaque buildup and blockage of blood flow to the heart.",
+      "eli5": "Like strong water pounding inside a pipe until the lining gets rough and gunk sticks until it clogs."
+    },
+    {
+      "q": "When the heart must pump against high blood pressure for years, what harmful change can happen to the main pumping chamber (left ventricle) before heart failure develops?",
+      "o": [
+        "The chamber wall becomes thin like paper and pumps extra well",
+        "The heart valves stop opening and closing completely",
+        "The heart shrinks to half its size and needs less blood",
+        "The muscle wall thickens and stiffens, then weakens so it pumps poorly"
+      ],
+      "a": 4,
+      "tip": "Pumping against high resistance causes left ventricular thickening that can progress to poor pumping and heart failure.",
+      "eli5": "Like lifting too-heavy groceries every day until your arm gets bulky, stiff, and then worn out."
+    },
+    {
+      "q": "What does heart failure mean when it develops as a complication of long-standing high blood pressure?",
+      "o": [
+        "The heart cannot pump enough blood to meet the body's needs, causing breathlessness and fluid buildup",
+        "The heart stops beating for a second and then becomes stronger than normal",
+        "The heart beats normally but the lungs stop working for no reason",
+        "The heart can pump extra blood forever without getting tired"
+      ],
+      "a": 1,
+      "tip": "Heart failure means the heart cannot pump enough blood to meet the body's needs.",
+      "eli5": "Like a tired delivery truck that can no longer carry all the packages, so boxes pile up and deliveries run late."
+    },
+    {
+      "q": "How does uncontrolled high blood pressure raise the risk of a stroke (brain injury from a blocked or burst vessel)?",
+      "o": [
+        "It makes brain blood vessels stronger and more flexible",
+        "It makes the brain need less blood to work normally",
+        "It damages brain arteries so they are more likely to clog with a clot or burst and bleed",
+        "It protects brain vessels by lowering the amount of blood they carry"
+      ],
+      "a": 3,
+      "tip": "Hypertension damages brain arteries, increasing risk of both blockage by a clot and rupture with bleeding.",
+      "eli5": "Like over-pressured pipes to an upstairs room that can clog with rust or burst and flood the room."
+    },
+    {
+      "q": "A person with years of uncontrolled high blood pressure develops heart failure, where the heart pumps poorly. Which 2 of these are typical signs of that complication? (Choose 2)",
+      "o": [
+        "Shortness of breath during activity or when lying flat",
+        "Fever and sore throat that clears in two days",
+        "Swelling in the feet, ankles, or legs from fluid buildup",
+        "Rash on one arm that fades after a few hours"
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "tip": "Poor pumping in heart failure causes fluid backup in the lungs and legs, leading to breathlessness and swelling.",
+      "eli5": "Like a weak pump that lets water back up, flooding the basement floor and making the upstairs steamy."
+    },
+    {
+      "q": "What is an aneurysm, a blood vessel complication that long-term high blood pressure can cause?",
+      "o": [
+        "A fast heartbeat that only happens after exercise",
+        "A low blood sugar level that improves after eating",
+        "A small cut on the skin that heals quickly",
+        "A weak, bulging spot in an artery wall that can tear or burst"
+      ],
+      "a": 4,
+      "tip": "Chronic high pressure can weaken an artery wall, creating a bulging aneurysm that may rupture.",
+      "eli5": "Like an old balloon with one thin spot that bulges out when you blow too hard and could pop."
+    },
+    {
+      "q": "Why are adults asked to sit quietly and rest for about 5 minutes before a blood pressure check?",
+      "o": [
+        "Because sitting quietly permanently lowers high blood pressure",
+        "To let a temporary rise from walking or climbing stairs settle so the reading shows a resting level",
+        "Because resting makes arteries narrower to improve flow",
+        "Because rest raises blood pressure to its highest daily level"
+      ],
+      "a": 2,
+      "tip": "Resting quietly for about 5 minutes before measuring helps show a true resting blood pressure.",
+      "eli5": "Like letting soup stop bubbling before you taste it, resting lets your blood flow calm down first."
+    },
+    {
+      "q": "Why are you told to avoid coffee, exercise, and tobacco for about 30 minutes before a blood pressure check?",
+      "o": [
+        "Because they make the cuff slip off the arm",
+        "Because they permanently lower blood pressure for a week",
+        "Because they have no effect and are avoided only to save time",
+        "They can raise blood pressure for a short time and make the reading falsely high"
+      ],
+      "a": 4,
+      "tip": "Caffeine, recent exercise, and tobacco can temporarily raise blood pressure.",
+      "eli5": "Like running makes you breathe fast for a while, coffee and exercise rev up pressure for a short time."
+    },
+    {
+      "q": "Why does using the correct cuff size matter when measuring blood pressure on the upper arm?",
+      "o": [
+        "A cuff that is too small or too tight can squeeze too much and give a falsely high reading",
+        "A larger cuff always gives a higher reading than a smaller cuff",
+        "Cuff size only affects comfort and never affects the numbers",
+        "A loose cuff over thick clothing is more accurate than the correct size on bare skin"
+      ],
+      "a": 1,
+      "tip": "A too-small or too-tight arm cuff can give a falsely high blood pressure reading.",
+      "eli5": "Like wearing shoes two sizes too small pinches your feet, a tiny cuff pinches and pushes the number up."
+    },
+    {
+      "q": "Sara's blood pressure is high at the clinic but normal when she measures calmly at home. Her doctor calls this the white-coat effect related to the nervous system. What does this mean?",
+      "o": [
+        "Her home cuff must be broken because blood pressure cannot change between places",
+        "She has a hypertensive crisis with systolic higher than 180 at home",
+        "Stress or nerves at the visit can temporarily raise blood pressure, so home readings help show her usual level",
+        "Her arteries have become permanently narrow and cannot return to normal"
+      ],
+      "a": 3,
+      "tip": "Stress from the nervous system can temporarily raise blood pressure in the clinic, called the white-coat effect.",
+      "eli5": "Like stage fright makes your heart pound before a school play, clinic nerves can push the number up for a bit."
+    },
+    {
+      "q": "A doctor asks you to check blood pressure at home for a week to help with diagnosis. Which 2 habits give the most useful record? (Choose 2)",
+      "o": [
+        "Measure at about the same times each day after sitting and resting",
+        "Write down the date, time, and both top and bottom numbers for each reading",
+        "Measure only right after coffee or an argument when you feel tense",
+        "Guess the numbers from how you feel instead of using the cuff"
+      ],
+      "a": [
+        1,
+        2
+      ],
+      "tip": "Home monitoring is most useful when taken at consistent resting times with a written log of both numbers.",
+      "eli5": "Like keeping a homework chart with dates to show the teacher, same-time checks plus notes show the real pattern."
+    },
+    {
+      "q": "Before measuring, you are asked to empty your bladder and to stay silent and still during the check. Why?",
+      "o": [
+        "Talking and moving help lower the reading to a calmer level",
+        "A full bladder lowers blood pressure by removing extra fluid",
+        "Staying still and silent is only polite and does not affect the numbers",
+        "A full bladder and talking or moving can temporarily raise the reading"
+      ],
+      "a": 4,
+      "tip": "A full bladder, talking, and moving during measurement can temporarily raise blood pressure.",
+      "eli5": "Like wiggling on a bathroom scale makes the weight jump, holding it in and chatting wiggles the pressure up."
+    },
+    {
+      "q": "Which dinner best matches the DASH eating pattern, which emphasizes fruits, vegetables, whole grains, lean protein, and less salt?",
+      "o": [
+        "Fried chicken, white biscuits with butter, salty fries, and cola",
+        "Bacon cheeseburger, processed cheese, chips, and sweetened iced tea",
+        "Grilled chicken breast, brown rice, steamed broccoli and carrots, and a fresh apple",
+        "Hot dogs, white bread, canned soup high in salt, and cake"
+      ],
+      "a": 3,
+      "tip": "A DASH meal combines lean protein, whole grains, vegetables, and fruit while keeping salt low.",
+      "eli5": "Think of your plate like a colorful lunchbox: mostly plants and plain grains with a small piece of lean meat, not greasy fast food."
+    },
+    {
+      "q": "Why does the DASH eating pattern call for less sodium (salt)?",
+      "o": [
+        "Less sodium helps lower blood pressure by reducing extra fluid the body holds",
+        "Less sodium makes food cook faster and stay fresh longer",
+        "Less sodium mainly helps bones grow stronger",
+        "Less sodium mainly helps you sleep fewer hours"
+      ],
+      "a": 1,
+      "tip": "Eating less sodium helps prevent and lower high blood pressure.",
+      "eli5": "Salt is like a sponge that holds water in your body, and extra water makes more pressure in the pipes."
+    },
+    {
+      "q": "Which 2 of these foods fit well in the DASH eating pattern? (Choose 2)",
+      "o": [
+        "Candy bar with added sugars",
+        "Fresh carrots with no added salt",
+        "Deep-fried chicken with salty skin",
+        "Plain oatmeal made from whole grains"
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "tip": "DASH favors plain vegetables and whole grains over sugary and salty fried foods.",
+      "eli5": "Shopping for DASH is like picking foods close to the farm, not foods from the candy or fryer aisle."
+    },
+    {
+      "q": "You are dining out and want to follow DASH advice to choose low-salt foods. Which order is best?",
+      "o": [
+        "Extra salty broth soup with ham, pickles, and regular chips",
+        "Grilled fish with no added salt, plain baked potato, steamed vegetables, and lemon instead of salt",
+        "Pepperoni pizza with extra cheese and salty sausage",
+        "Fried noodles with soy sauce packets and salted peanuts"
+      ],
+      "a": 2,
+      "tip": "When dining out for DASH, choose foods cooked without added salt and flavor with lemon or herbs.",
+      "eli5": "Eating out on DASH is like cooking at home: ask for plain grilled food and use lemon like a squeeze of sunshine instead of the salt shaker."
+    },
+    {
+      "q": "DASH and heart-healthy eating advise cutting back on saturated and trans fat. Which cooking choice best follows that advice?",
+      "o": [
+        "Fry everything in butter and stick margarine",
+        "Cook with olive oil and choose baked fish instead of fatty sausage",
+        "Add extra cheese sauce and cream to every meal",
+        "Choose pastries made with shortening and palm oil"
+      ],
+      "a": 2,
+      "tip": "DASH favors unsaturated oils and lean proteins over butter, fatty meats, and trans-fat pastries.",
+      "eli5": "Think of fats like school glue: olive oil and fish keep things flowing smoothly, while butter and grease clog things up."
+    },
+    {
+      "q": "DASH advises limiting added sugars along with salt and unhealthy fats. Which swap best follows that advice?",
+      "o": [
+        "Replace water with regular soda and add candy for a snack",
+        "Replace soda and candy with water and a piece of fresh fruit",
+        "Replace fruit with frosted cake and sweetened energy drinks",
+        "Add extra sugar to tea and choose sweetened cereal for every meal"
+      ],
+      "a": 1,
+      "tip": "DASH limits added sugars by choosing water and whole fruit instead of soda and sweets.",
+      "eli5": "Swapping soda for water and fruit is like trading a sugar flood for a gentle rain with vitamins inside."
+    },
+    {
+      "q": "The DASH eating pattern is often suggested for blood pressure health. What foods does it emphasize?",
+      "o": [
+        "Mostly processed meats, white bread, sugary drinks, and salty snacks",
+        "Fruits, vegetables, whole grains, lean proteins, and lower-sodium foods",
+        "Only meat and cheese with no fruits, vegetables, or grains",
+        "Mostly fried foods, butter, sweets, and high-salt fast food"
+      ],
+      "a": 2,
+      "tip": "The DASH pattern emphasizes fruits, vegetables, whole grains, lean proteins, and reduced sodium.",
+      "eli5": "Think of your plate like a colorful garden salad with some grilled chicken or beans, not a bag of salty chips."
+    },
+    {
+      "q": "Why can eating a lot of salty (high-sodium) food over time raise blood pressure?",
+      "o": [
+        "Salt thins the blood so it flows too quickly and stretches the arteries",
+        "Salt removes red blood cells so the heart has to beat much slower",
+        "Salt turns into sugar in the blood and blocks the heart valves",
+        "Extra sodium makes the body hold extra water, so there is more fluid for the heart and vessels to handle"
+      ],
+      "a": 4,
+      "tip": "Excess sodium causes the body to retain water, increasing blood volume and pressure against artery walls.",
+      "eli5": "Like adding too much water to a garden hose, more fluid inside makes more push on the sides."
+    },
+    {
+      "q": "Maria wants to follow salt restriction when dining out. Which request best shows that?",
+      "o": [
+        "Ask for the meal made with little or no added salt and get sauces and dressings on the side",
+        "Ask for extra soy sauce, gravy, and pickles for more flavor",
+        "Choose breaded and fried meat with cheese sauce and salty cured meats",
+        "Drink the broth from canned soup and finish the whole salty seasoning packet"
+      ],
+      "a": 1,
+      "tip": "Salt restriction includes choosing low-salt foods when dining out and not adding salt.",
+      "eli5": "Like asking the cook to go easy on the seasoning, you keep control of the salt shaker."
+    },
+    {
+      "q": "Which 2 choices show heart-healthy eating that helps blood pressure by cutting sodium, unhealthy fats, and added sugars? (Choose 2)",
+      "o": [
+        "Soda and sweetened iced tea with every meal",
+        "Fresh fruit for dessert instead of cake with sugary frosting",
+        "Bacon, sausage, and deep-fried chicken every morning",
+        "Grilled fish or beans with brown rice and steamed vegetables with little salt"
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "tip": "Heart-healthy eating reduces sodium, saturated and trans fat, cholesterol, and added sugars.",
+      "eli5": "Like packing a light backpack for school instead of a heavy one, these meals give your heart less extra work."
+    },
+    {
+      "q": "Carlos wants to use less salt when preparing food at home. Which cooking habit best helps lower sodium?",
+      "o": [
+        "Sprinkle extra table salt on food while cooking and again at the table",
+        "Cook mostly with instant noodles, canned gravy, and salty seasoning packets",
+        "Flavor food with herbs, garlic, lemon, or pepper instead of adding salt",
+        "Fry everything in butter and top it with salty cheese and bacon bits"
+      ],
+      "a": 3,
+      "tip": "Salt restriction includes not adding salt when preparing food and flavoring with other seasonings.",
+      "eli5": "Like using crayons instead of one gray marker, herbs and lemon add color and taste without salt."
+    },
+    {
+      "q": "Tom is comparing two cans of beans to eat less sodium. How can the Nutrition Facts label help him choose?",
+      "o": [
+        "Choose the can with added sugary syrup for better taste",
+        "Ignore the label and pick the can with the saltiest tasting broth",
+        "Pick the can that lists much less sodium per serving, such as no salt added or low sodium",
+        "Pick the can with more saturated fat and cholesterol for richer flavor"
+      ],
+      "a": 3,
+      "tip": "Choosing low-salt or no-salt-added foods by checking sodium on the label lowers sodium intake.",
+      "eli5": "Like comparing price tags when shopping, you compare sodium numbers and pick the lower one."
+    },
+    {
+      "q": "Why does getting regular aerobic exercise, like brisk walking, help lower blood pressure over time?",
+      "o": [
+        "It permanently narrows the arteries so blood flows faster",
+        "It helps the heart pump stronger with less effort and keeps vessels flexible",
+        "It raises resting blood pressure so the body gets used to it",
+        "It lowers pressure only while moving and has no lasting effect afterward"
+      ],
+      "a": 2,
+      "tip": "Regular aerobic activity strengthens the heart and keeps blood vessels flexible, so blood flows with less resistance.",
+      "eli5": "Like practicing pushing a swing, a stronger heart can move blood easily without straining."
+    },
+    {
+      "q": "Which 2 activities together give both aerobic exercise and strength training that help manage blood pressure? (Choose 2)",
+      "o": [
+        "Brisk walking, biking, or swimming",
+        "Watching television from the couch for hours",
+        "Using light weights or resistance bands about 2 days a week",
+        "Smoking a cigarette to relax after work"
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "tip": "Guidance for blood pressure health includes regular aerobic activity plus strength training.",
+      "eli5": "Like eating both vegetables and protein, walking trains the heart and lungs while light weights train the muscles."
+    },
+    {
+      "q": "How does carrying a lot of extra body weight tend to raise blood pressure?",
+      "o": [
+        "Extra weight makes vessels much wider so pressure always drops",
+        "Extra weight only affects the knees and has no effect on the heart",
+        "Extra weight lowers appetite, which directly raises blood pressure",
+        "Extra tissue needs more blood flow, so the heart must push harder and resistance rises"
+      ],
+      "a": 4,
+      "tip": "More body tissue requires more blood flow, which increases the workload on the heart and vessel resistance.",
+      "eli5": "Like adding more rooms to water with one hose, the pump must push harder to reach everywhere."
+    },
+    {
+      "q": "David has high blood pressure and has not been active for years. What is the safest way for him to start exercising?",
+      "o": [
+        "Train very hard for a long race this weekend",
+        "Do very heavy lifting to failure with no rest",
+        "Start with short easy walks and build up slowly, checking with his doctor if advised",
+        "Exercise only when he feels chest pain or severe dizziness"
+      ],
+      "a": 3,
+      "tip": "Inactive adults should start with low amounts and build up gradually, with medical guidance when needed.",
+      "eli5": "Like warming up soup on low heat, start gentle and turn it up little by little."
+    },
+    {
+      "q": "When doing moderate-intensity aerobic activity for blood pressure health, such as brisk walking, how should the effort feel?",
+      "o": [
+        "Breathing and heart rate are up a bit, but you can still talk in short sentences",
+        "You are gasping and cannot catch your breath at all",
+        "Your breathing feels exactly the same as sitting on the couch",
+        "You feel chest pain and severe dizziness, which means it is working"
+      ],
+      "a": 1,
+      "tip": "Moderate intensity raises breathing and heart rate but still allows conversation.",
+      "eli5": "Like hurrying to class, you breathe faster but can still chat with a friend."
+    },
+    {
+      "q": "Why do doctors say losing even a small amount of extra weight can help lower blood pressure?",
+      "o": [
+        "Weight loss helps only if you reach an athlete's weight",
+        "Gaining more weight is the fastest way to relax blood vessels",
+        "Small weight loss works only if you also start smoking",
+        "Even a small loss lessens the workload on the heart and blood vessels"
+      ],
+      "a": 4,
+      "tip": "Even modest weight loss reduces strain on the heart and vessels, which can lower blood pressure.",
+      "eli5": "Like taking a heavy backpack off, even a little less load makes the climb easier for the heart."
+    },
+    {
+      "q": "Dan smokes a cigarette and measures his blood pressure a few minutes later. Why is the reading often higher than his usual?",
+      "o": [
+        "Smoke adds extra water to the blood, which lowers pressure for a short time",
+        "Nicotine makes blood vessels tighten for a short time, which raises pressure",
+        "Smoking slows the heartbeat right away, which lowers pressure",
+        "Tobacco relaxes artery walls, letting blood flow with less pressure"
+      ],
+      "a": 2,
+      "tip": "Nicotine causes a short-term tightening of blood vessels that temporarily raises blood pressure.",
+      "eli5": "Like pinching a garden hose for a minute makes the water push harder, tight vessels make blood push harder."
+    },
+    {
+      "q": "Carlos switched from cigarettes to e-cigarettes (vaping) and chewing tobacco, thinking they are safe for blood pressure. What should he know?",
+      "o": [
+        "They still contain nicotine and chemicals that can raise blood pressure and harm blood vessels",
+        "They lower blood pressure and help protect the arteries",
+        "They affect only the lungs and never change blood pressure",
+        "They cure high blood pressure if you switch completely"
+      ],
+      "a": 1,
+      "tip": "Vaping and smokeless tobacco still deliver nicotine that can raise blood pressure and damage vessels.",
+      "eli5": "Switching cups does not help if the same strong coffee is inside. The same harmful nicotine is still inside."
+    },
+    {
+      "q": "Maya often drinks several alcoholic drinks in an evening, most days of the week. How does this heavy drinking pattern affect blood pressure over time?",
+      "o": [
+        "It has no effect on blood pressure if she drinks in the evening",
+        "It lowers blood pressure permanently by relaxing the heart",
+        "It only affects the liver and never changes blood pressure",
+        "It raises blood pressure and makes it harder to control"
+      ],
+      "a": 4,
+      "tip": "Regular heavy alcohol use raises blood pressure over time.",
+      "eli5": "Like adding too much salt to soup every day ruins the taste, too much alcohol every day pushes pressure up."
+    },
+    {
+      "q": "For adults who drink alcohol, which daily habit best fits heart-healthy guidance to avoid raising blood pressure?",
+      "o": [
+        "Drink as much as wanted as long as it is beer and not spirits",
+        "Drink 4 to 5 drinks every day to build tolerance",
+        "Keep it low — about 1 drink a day or less for women and 2 drinks a day or less for men",
+        "Save all drinks for one heavy binge day each week"
+      ],
+      "a": 3,
+      "tip": "Limiting alcohol to about 1 drink a day or less for women and 2 or less for men helps avoid raising blood pressure.",
+      "eli5": "Like sugar in tea, a tiny bit is less harmful than cup after cup. Less alcohol puts less strain on the body."
+    },
+    {
+      "q": "Which sleep habit helps protect against high blood pressure?",
+      "o": [
+        "Staying up most of the night and sleeping only 3 to 4 hours",
+        "Getting about 7 to 9 hours of steady, good-quality sleep most nights",
+        "Sleeping 12 hours every night and napping all day",
+        "Working irregular hours with broken sleep and no regular schedule"
+      ],
+      "a": 2,
+      "tip": "Getting about 7 to 9 hours of regular good-quality sleep helps keep blood pressure healthy.",
+      "eli5": "Like letting a phone charge fully overnight, the body needs a full night of rest to work calmly next day."
+    },
+    {
+      "q": "Which daily habit for handling stress is most likely to help keep blood pressure healthy?",
+      "o": [
+        "Taking short breaks to walk, breathe slowly, or relax instead of smoking or drinking when stressed",
+        "Smoking an extra cigarette to calm down when feeling stressed",
+        "Drinking several alcoholic drinks every night to unwind from stress",
+        "Bottling up stress and skipping sleep to work longer hours"
+      ],
+      "a": 1,
+      "tip": "Healthy stress breaks like walking and slow breathing help blood pressure, while smoking or heavy drinking to cope raises it.",
+      "eli5": "Like letting steam out of a pot slowly instead of shaking it, a calm walk lets stress out safely."
+    },
+    {
+      "q": "What does your blood pressure actually measure in your body?",
+      "o": [
+        "How fast you breathe during rest",
+        "The force of blood pushing against artery walls",
+        "The amount of cholesterol in your blood",
+        "How much food your stomach is digesting"
+      ],
+      "a": 2,
+      "tip": "Blood pressure is the force of blood pushing against artery walls.",
+      "eli5": "Think of water pushing on the inside of a garden hose — blood pushes on its tubes the same way."
+    },
+    {
+      "q": "Hypertension means the pressure is too high in which blood vessels?",
+      "o": [
+        "Veins that bring blood back to the heart at low pressure",
+        "Tubes that carry urine from the kidneys",
+        "Airways that carry air into the lungs",
+        "Arteries that carry blood out from the heart"
+      ],
+      "a": 4,
+      "tip": "Hypertension means the force of blood against artery walls is consistently too high.",
+      "eli5": "Arteries are like the main pipes leaving the heart, so extra pushing strains those pipes."
+    },
+    {
+      "q": "Everyone has blood pressure. When do doctors call it hypertension?",
+      "o": [
+        "When the force against artery walls stays too high over time",
+        "Whenever any blood is flowing through the body",
+        "Only right after exercise or stress",
+        "Only when the heart stops beating"
+      ],
+      "a": 1,
+      "tip": "Hypertension means blood pressure stays consistently too high, not just a brief rise.",
+      "eli5": "Like a noisy classroom all day versus loud for one minute — doctors worry about the all-day pattern."
+    },
+    {
+      "q": "The nervous system is one factor that affects blood pressure. What does it do?",
+      "o": [
+        "Keeps blood pressure exactly the same all day",
+        "Slowly makes new blood cells over many weeks",
+        "Quickly signals the heart and vessels to raise or lower pressure as needed",
+        "Blocks any change from activity or stress"
+      ],
+      "a": 3,
+      "tip": "The nervous system helps quickly adjust blood pressure up or down for activity, stress, and rest.",
+      "eli5": "Think of a thermostat turning heat up or down fast — your nerves turn pressure up or down fast."
+    },
+    {
+      "q": "Stiff and narrow arteries are linked to higher blood pressure. Why does this happen?",
+      "o": [
+        "They make the blood thinner and easier to pump",
+        "They increase resistance, so the heart must push harder to move blood",
+        "They stop blood from ever reaching the brain",
+        "They remove extra salt from the blood"
+      ],
+      "a": 2,
+      "tip": "Stiffer and narrower arteries increase resistance to blood flow, which raises pressure.",
+      "eli5": "Like pinching a garden hose — the same water needs much more push to get through."
+    },
+    {
+      "q": "High blood pressure is generally defined as 130/80 mm Hg or higher. If only the top number or only the bottom number reaches that level, what does it mean?",
+      "o": [
+        "It is ignored unless both numbers are high",
+        "It means the cuff was put on upside down",
+        "It means blood pressure cannot be measured",
+        "It is still counted as high blood pressure"
+      ],
+      "a": 4,
+      "tip": "Reaching 130 systolic or 80 diastolic or higher counts as high blood pressure.",
+      "eli5": "Like failing either part of a two-part test — either high score alone puts you in the high group."
+    },
+    {
+      "q": "When you use an upper-arm blood pressure cuff, where should you place the cuff?",
+      "o": [
+        "Over a thick sweater sleeve on the forearm, just above the wrist",
+        "On the bare upper arm, snug, with the lower edge about 1 inch above the bend of the elbow",
+        "Loosely around the upper arm over a coat, with the tube hanging down",
+        "Around the neck or upper chest where the heartbeat is felt"
+      ],
+      "a": 2,
+      "tip": "The cuff should be snug on the bare upper arm with its lower edge just above the elbow crease.",
+      "eli5": "Like measuring your waist for pants, you need the tape right on the skin in the right spot, not over a bulky jacket."
+    },
+    {
+      "q": "During an arm-cuff reading, you are asked to rest your arm on a table so the cuff is about level with your heart. Why?",
+      "o": [
+        "To keep the cuff warm so the machine works faster",
+        "To make the veins stand out so the cuff can find them",
+        "To prevent the arm from getting tired during the test",
+        "To prevent gravity from making the reading falsely high or low if the arm hangs too low or is held too high"
+      ],
+      "a": 4,
+      "tip": "The cuff should be at heart level because arm position changes the pressure reading due to gravity.",
+      "eli5": "Like holding a garden hose up or down changes how hard water pushes, holding your arm up or down changes the pressure number."
+    },
+    {
+      "q": "At a visit the nurse takes your blood pressure twice, about a minute apart, and averages the two numbers. Why?",
+      "o": [
+        "Because blood pressure shifts a little from moment to moment, so averaging two close readings gives a steadier result",
+        "Because the first reading erases the second reading in the machine memory",
+        "Because two readings are needed to charge the insurance company twice",
+        "Because blood pressure stays exactly the same all day and one check is never enough paperwork"
+      ],
+      "a": 1,
+      "tip": "Blood pressure fluctuates during the day, so averaging repeat readings taken a minute apart improves reliability.",
+      "eli5": "Like taking two bites of soup to check if it is salty enough, two quick checks give a better idea than one sip."
+    },
+    {
+      "q": "Why does a doctor often measure blood pressure in both the left arm and the right arm during a first checkup?",
+      "o": [
+        "To exercise both arms equally before the exam",
+        "To decide which arm is stronger for lifting weights",
+        "To see if one arm reads consistently higher so future checks can use the higher-reading arm",
+        "To compare blood pressure with leg muscle strength"
+      ],
+      "a": 3,
+      "tip": "A first visit often includes both arms to detect a consistent between-arm difference and guide which arm to use later.",
+      "eli5": "Like checking both shoes for size before you pick a pair to wear, the doctor checks both arms to pick the best one to track."
+    },
+    {
+      "q": "You bring your home blood pressure monitor to a clinic appointment and the nurse compares it with the clinic device. Why is this check useful?",
+      "o": [
+        "To use up the battery in your home device faster",
+        "To check that your home monitor and cuff give accurate readings you can trust at home",
+        "To prove that home monitors always replace clinic visits",
+        "To clean your device with clinic soap and water"
+      ],
+      "a": 2,
+      "tip": "Home monitors should be checked against a clinic device to confirm accuracy and correct cuff fit.",
+      "eli5": "Like checking your kitchen scale against the store scale with the same apple, you compare monitors to know yours tells the truth."
+    },
+    {
+      "q": "For most adults checking at home, why is a validated automatic upper-arm cuff usually recommended over a wrist or finger device?",
+      "o": [
+        "Wrist and finger devices are larger and harder to carry in a bag",
+        "Upper-arm cuffs are cheaper because they use no batteries",
+        "Upper-arm cuffs never need the correct size or position",
+        "Upper-arm devices are generally more accurate because wrist and finger readings shift a lot with small changes in hand position and temperature"
+      ],
+      "a": 4,
+      "tip": "Validated upper-arm monitors are preferred for most adults because wrist and finger sites are more sensitive to position errors.",
+      "eli5": "Like measuring flour in a steady cup on the counter beats a wobbly spoon in your hand, the upper arm gives a steadier measure than the wrist."
+    },
+    {
+      "q": "An adult is told their blood pressure is in the Elevated category, not hypertension. What does that mean?",
+      "o": [
+        "The top number is below 120 and the bottom number is below 80",
+        "The top number is 120-129 and the bottom number is below 80, just below hypertension",
+        "The top number is 130-139 or the bottom number is 80-89",
+        "The top number is 140 or higher or the bottom number is 90 or higher"
+      ],
+      "a": 2,
+      "tip": "Elevated is systolic 120-129 with diastolic less than 80, which is above normal but below the 130/80 hypertension threshold.",
+      "eli5": "Think like a yellow traffic light. Elevated is a caution signal before the red light of hypertension."
+    },
+    {
+      "q": "Why is a reading of 116/74 mm Hg classified as Normal blood pressure?",
+      "o": [
+        "Both numbers are in the Stage 1 hypertension range",
+        "The top number is normal but the bottom number is too high",
+        "It was taken only once, so it cannot be classified",
+        "Both numbers are below the limits of 120 on top and 80 on bottom"
+      ],
+      "a": 4,
+      "tip": "Normal requires both systolic below 120 and diastolic below 80.",
+      "eli5": "Like needing two passing grades to pass a class. Both the top and bottom numbers must stay under their limits for normal."
+    },
+    {
+      "q": "If the top (systolic) number fits one blood pressure category and the bottom (diastolic) number fits a higher category, how is the overall category decided?",
+      "o": [
+        "By averaging the two numbers together",
+        "By using the higher, or more serious, of the two categories",
+        "By using the lower, or healthier, of the two categories",
+        "By using only the top number and ignoring the bottom number"
+      ],
+      "a": 2,
+      "tip": "The overall category is assigned from whichever number falls in the higher category.",
+      "eli5": "Like a team grade based on the weakest player. The worse number sets the safety level for the whole reading."
+    },
+    {
+      "q": "What does it mean when an adult moves from Stage 1 hypertension to Stage 2 hypertension?",
+      "o": [
+        "Blood pressure has risen from 130-139 or 80-89 into 140 or higher or 90 or higher, a more serious range",
+        "Blood pressure has fallen back into the normal range below 120/80",
+        "Blood pressure is now in the Elevated range of 120-129 with bottom below 80",
+        "Blood pressure is fluctuating normally during the day"
+      ],
+      "a": 1,
+      "tip": "Stage 2 starts at 140 systolic or 90 diastolic, which is higher and more serious than Stage 1 at 130-139 or 80-89.",
+      "eli5": "Like climbing from the first step to a higher step on a ladder. Stage 2 is higher up and means greater strain on the body."
+    },
+    {
+      "q": "Why do doctors still pay close attention to Elevated blood pressure even though it is not yet called hypertension?",
+      "o": [
+        "Because it can damage arteries in minutes like a hypertensive crisis",
+        "Because it is above normal and often progresses to hypertension without healthy changes",
+        "Because it means secondary hypertension with a clear medical cause was found",
+        "Because it means blood pressure no longer fluctuates during the day"
+      ],
+      "a": 2,
+      "tip": "Elevated is above normal and is a warning stage that often leads to hypertension if habits do not change.",
+      "eli5": "Like dark clouds before rain. Elevated does not mean the storm yet, but it warns you to bring an umbrella."
+    },
+    {
+      "q": "Which 2 statements about adult blood pressure categories are correct? (Choose 2)",
+      "o": [
+        "Normal blood pressure is below 120/80 mm Hg",
+        "Stage 2 hypertension is 140 or higher on top or 90 or higher on bottom",
+        "Elevated blood pressure starts at 130/80 mm Hg",
+        "High blood pressure is generally defined as starting at 140/90 mm Hg"
+      ],
+      "a": [
+        1,
+        2
+      ],
+      "tip": "Normal is below 120/80 and Stage 2 is 140 or higher or 90 or higher, while hypertension in general starts at 130/80.",
+      "eli5": "Like clothing sizes from small to extra-large. Normal is the smallest size, and Stage 2 is a much larger size than Elevated."
+    },
+    {
+      "q": "Ben's blood pressure crept up slowly from his 30s to his 50s, and tests found no single kidney or hormone problem. Which feature of primary hypertension does this show?",
+      "o": [
+        "It starts suddenly overnight and then goes away by itself",
+        "It usually develops gradually over many adult years with no single cause found",
+        "It only happens in young children for a few days",
+        "It is always caused by one injury that heals quickly"
+      ],
+      "a": 2,
+      "tip": "Primary hypertension typically develops slowly over years without one identifiable cause.",
+      "eli5": "Like paint slowly fading in the sun, primary high pressure builds little by little over a long time."
+    },
+    {
+      "q": "In a group of 100 adults who have high blood pressure, about how many have primary hypertension rather than high pressure from one clear medical cause?",
+      "o": [
+        "About 5 of 100",
+        "About 25 of 100",
+        "About 50 of 100",
+        "About 90 of 100"
+      ],
+      "a": 4,
+      "tip": "Most adult high blood pressure is primary hypertension, about 9 in 10 cases.",
+      "eli5": "Like most apples in a big bag being red apples, most high blood pressure cases are the primary type."
+    },
+    {
+      "q": "Which set of factors together best explains why an adult develops primary hypertension?",
+      "o": [
+        "Aging plus family genes plus long-term habits like smoking, low activity, and salty eating",
+        "Catching a cold virus one time in winter",
+        "Having a broken arm that heals in a few weeks",
+        "Drinking one glass of water on a hot day"
+      ],
+      "a": 1,
+      "tip": "Primary hypertension comes from many small risks adding together, not one single cause.",
+      "eli5": "Like a team losing because of many small mistakes, not one play, many factors team up to raise pressure."
+    },
+    {
+      "q": "Ana has primary hypertension with no single cause to remove. Why does her doctor talk about long-term control with healthy habits and regular checks instead of a one-time cure?",
+      "o": [
+        "Because healthy habits never help blood pressure at all",
+        "Because one pill or surgery permanently cures primary hypertension in a week",
+        "Because with no single cause to fix, blood pressure must be managed over time",
+        "Because doctors only treat primary hypertension in the emergency room"
+      ],
+      "a": 3,
+      "tip": "With no single cause to cure, primary hypertension is managed long-term with lifestyle and follow-up.",
+      "eli5": "Like keeping a garden weed-free with regular care, pressure stays healthier with steady habits, not one fix."
+    },
+    {
+      "q": "Carlos has a family history of primary hypertension, and he also smokes and gets little exercise. What is true about his risk compared with someone who has only family history?",
+      "o": [
+        "His smoking and low activity do not affect inherited risk at all",
+        "His smoking and low activity add to his inherited risk, so his overall risk is higher",
+        "His smoking and exercise habits erase his family history completely",
+        "Only family history matters after age 60, habits never matter"
+      ],
+      "a": 2,
+      "tip": "Inherited risk and lifestyle risks add together to raise primary hypertension risk.",
+      "eli5": "Like carrying both a heavy backpack and heavy shopping bags, genes plus unhealthy habits make the load heavier."
+    },
+    {
+      "q": "For adults at risk for primary hypertension or living with it, what is usually the first and ongoing foundation of care?",
+      "o": [
+        "Only going to urgent care when feeling very sick",
+        "Taking herbal powders instead of any checkups or habits",
+        "Avoiding all physical activity and vegetables to rest the heart",
+        "Steady lifestyle steps like heart-healthy eating, regular activity, not smoking, and keeping a healthy weight"
+      ],
+      "a": 4,
+      "tip": "Lifestyle changes are the foundation of preventing and treating hypertension.",
+      "eli5": "Like brushing teeth every day to prevent cavities, daily healthy habits are the base for healthy pressure."
+    },
+    {
+      "q": "Anna has secondary hypertension from a kidney artery problem, and her blood pressure improved a lot after the artery problem was fixed. What does this show about secondary hypertension?",
+      "o": [
+        "It always turns into primary hypertension over time.",
+        "Treating or removing the underlying cause can often lower blood pressure or cure it.",
+        "Healthy habits have no effect when hypertension is secondary.",
+        "Secondary hypertension can never be improved with treatment."
+      ],
+      "a": 2,
+      "tip": "Secondary hypertension has a clear medical cause, so treating that cause can often improve or resolve the high blood pressure.",
+      "eli5": "Like a loud smoke alarm stops when you put out the small kitchen fire that set it off."
+    },
+    {
+      "q": "The kidneys help control blood pressure by controlling how much salt and water stays in the body. How can long-term kidney disease cause secondary hypertension?",
+      "o": [
+        "By making the arteries more flexible and wider",
+        "By lowering the amount of blood the heart must pump",
+        "By making the body lose too much salt and water",
+        "By making the body hold on to extra salt and water, increasing blood volume"
+      ],
+      "a": 4,
+      "tip": "Damaged kidneys can hold on to extra salt and water, which increases blood volume and raises blood pressure.",
+      "eli5": "Like overfilling a water balloon, more fluid inside the same pipes creates more pressure."
+    },
+    {
+      "q": "What is renal artery stenosis (narrowing of the main artery that carries blood to a kidney) and how can it cause secondary hypertension?",
+      "o": [
+        "The narrowed artery makes the kidney think blood flow is low, so it sends hormone signals that raise blood pressure.",
+        "The narrowed artery lets extra blood reach the kidney, which lowers blood pressure.",
+        "The narrowed artery only affects urine color and does not affect blood pressure.",
+        "The narrowed artery makes the heart beat much slower and weaker."
+      ],
+      "a": 1,
+      "tip": "Narrowing of the artery to the kidney can trigger hormones that tighten vessels and hold salt and water, raising pressure.",
+      "eli5": "Like a garden sensor that thinks no water is coming, so it turns the hose up even higher."
+    },
+    {
+      "q": "Which 2 of these prescribed medicines can raise blood pressure and cause secondary hypertension in some people? (Choose 2)",
+      "o": [
+        "Daily multivitamin tablets",
+        "Birth control pills containing estrogen",
+        "Plain fiber supplements",
+        "Steroid pills such as prednisone"
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "tip": "Estrogen-containing birth control pills and corticosteroid pills such as prednisone are well-known drug causes of secondary hypertension.",
+      "eli5": "Like adding extra salt to soup without tasting, these medicines can quietly push pressure up while treating another problem."
+    },
+    {
+      "q": "The thyroid (a small gland in the neck) makes hormones that affect the heart and blood vessels. How can a thyroid hormone problem cause secondary hypertension?",
+      "o": [
+        "Too much or too little thyroid hormone can change heart rate and how tight blood vessels are, raising pressure.",
+        "Thyroid problems only affect weight and never affect blood pressure.",
+        "Thyroid problems always lower blood pressure to very low levels.",
+        "Thyroid hormone only affects sleep and does not affect the heart."
+      ],
+      "a": 1,
+      "tip": "Both overactive and underactive thyroid hormone levels can raise blood pressure by changing cardiac output and vessel resistance.",
+      "eli5": "Like a thermostat set wrong makes the furnace run too fast or the pipes too tight, the body pressure climbs."
+    },
+    {
+      "q": "Some babies are born with coarctation of the aorta (a narrow spot in the body's main artery). How can this cause secondary hypertension?",
+      "o": [
+        "The narrow spot makes blood flow too easily, so pressure falls everywhere.",
+        "The narrow spot only affects breathing and does not affect blood pressure.",
+        "The heart must push much harder to get blood past the narrow spot, so pressure is high above it, often in the arms.",
+        "The narrow spot makes the kidneys make less blood, so pressure drops."
+      ],
+      "a": 3,
+      "tip": "Coarctation of the aorta is a structural cause of secondary hypertension because the heart must generate higher pressure to push blood through the narrowing.",
+      "eli5": "Like pinching a garden hose in the middle, pressure builds up strong behind the pinch."
+    },
+    {
+      "q": "What does it mean to say something is a risk factor for high blood pressure?",
+      "o": [
+        "Everyone who has it will definitely get high blood pressure.",
+        "It raises the chance of developing high blood pressure, but does not guarantee it.",
+        "It is a symptom that appears only after blood pressure is very high.",
+        "It is a treatment that lowers blood pressure."
+      ],
+      "a": 2,
+      "tip": "A risk factor raises the likelihood of high blood pressure, it does not guarantee it.",
+      "eli5": "Like carrying a heavy backpack makes tripping more likely, but does not mean you will trip."
+    },
+    {
+      "q": "Which 2 of these are common risk factors for high blood pressure that you CAN change with daily habits? (Choose 2)",
+      "o": [
+        "Smoking cigarettes regularly",
+        "Growing older each year",
+        "Having a parent with high blood pressure",
+        "Getting very little physical activity most weeks"
+      ],
+      "a": [
+        1,
+        4
+      ],
+      "tip": "Smoking and little physical activity are modifiable risks, while age and family history cannot be changed.",
+      "eli5": "Like a messy room you can clean up versus birthdays that keep coming whether you like it or not."
+    },
+    {
+      "q": "Which of these habits does NOT raise the risk of high blood pressure — it helps keep risk lower instead?",
+      "o": [
+        "Smoking a pack of cigarettes each day",
+        "Sitting most of the day with almost no exercise",
+        "Taking a brisk 30-minute walk most days of the week",
+        "Eating salty fast food most days"
+      ],
+      "a": 3,
+      "tip": "Regular aerobic activity helps manage blood pressure, while smoking, inactivity, and salty eating raise risk.",
+      "eli5": "Like watering a plant helps it grow well, while forgetting water or stepping on it hurts it."
+    },
+    {
+      "q": "Kevin smoked daily for 10 years, then quit completely and stays smoke-free. What is true about his risk for high blood pressure compared with if he had kept smoking?",
+      "o": [
+        "Over time, his risk goes down compared with continuing to smoke.",
+        "His risk stays exactly the same as a current smoker forever.",
+        "He will never get high blood pressure now.",
+        "Quitting smoking raises his blood pressure risk."
+      ],
+      "a": 1,
+      "tip": "Quitting tobacco lowers heart and blood vessel risk over time, and quitting sooner helps more.",
+      "eli5": "Like stopping poking a bruise lets it heal better than if you keep poking it."
+    },
+    {
+      "q": "Which of these health backgrounds is also a common risk factor that makes high blood pressure more likely?",
+      "o": [
+        "Having 20/20 vision with glasses",
+        "Having seasonal allergies with sneezing in spring",
+        "Having a broken arm that healed last year",
+        "Having type 2 diabetes, which is high blood sugar that harms blood vessels"
+      ],
+      "a": 4,
+      "tip": "Type 2 diabetes damages blood vessels and often occurs together with high blood pressure.",
+      "eli5": "Like weeds in the same garden, diabetes and high blood pressure often grow together."
+    },
+    {
+      "q": "Based on health data in the United States, which statement about average risk for high blood pressure is true?",
+      "o": [
+        "Risk is exactly the same for every age and background.",
+        "Young children have the highest risk of primary hypertension.",
+        "Black adults, on average, develop high blood pressure more often and at younger ages than White adults.",
+        "Family history has no effect on risk."
+      ],
+      "a": 3,
+      "tip": "In the U.S., Black adults have higher average rates of hypertension, partly linked to genetics and social factors.",
+      "eli5": "Like some school classes catch colds more often, some groups face higher pressure risk on average."
+    },
+    {
+      "q": "Why do health educators often call high blood pressure a silent condition?",
+      "o": [
+        "Because blood pressure cuffs make no sound when the reading is high",
+        "Because most people with high blood pressure feel fine and notice no symptoms until it becomes very high",
+        "Because it only raises blood pressure during sleep when a person cannot feel it",
+        "Because symptoms always disappear before blood pressure rises"
+      ],
+      "a": 2,
+      "tip": "Usual high blood pressure typically causes no noticeable symptoms until it becomes very high.",
+      "eli5": "Like a slow leak in a bike tire you cannot see, pressure can be high for a long time without you feeling it."
+    },
+    {
+      "q": "A speaker at a health fair says, You will definitely feel it if your blood pressure is high. Why is this advice misleading?",
+      "o": [
+        "Because how you feel is not a reliable check; many adults with high blood pressure feel normal and need a cuff measurement to know",
+        "Because feeling tired always means blood pressure is low, not high",
+        "Because only doctors can feel a person's blood pressure with their hands",
+        "Because blood pressure can only be felt in the legs, not the whole body"
+      ],
+      "a": 1,
+      "tip": "Feeling well does not rule out high blood pressure; measurement is needed to know.",
+      "eli5": "You cannot tell if soup is too salty just by looking at the pot — you have to taste or test it, just like pressure needs a measurement."
+    },
+    {
+      "q": "What is true about headaches and blood pressure?",
+      "o": [
+        "Every headache means blood pressure is dangerously high",
+        "A mild headache alone can diagnose Stage 1 hypertension without a measurement",
+        "Most people with mildly high blood pressure do not get headaches, but a sudden severe headache can be a warning sign when pressure is very high",
+        "Headaches protect against high blood pressure by lowering artery pressure"
+      ],
+      "a": 3,
+      "tip": "Headaches are not a reliable sign of usual hypertension, but severe headache can occur with very high pressure.",
+      "eli5": "Like a smoke alarm that only rings in a big fire, a headache does not warn of everyday high pressure, only sometimes in a very serious spike."
+    },
+    {
+      "q": "Elena's blood pressure is very high and she now feels dizzy and light-headed when walking across the room. What does this dizziness most likely signal in this situation?",
+      "o": [
+        "That her blood pressure has returned to normal on its own",
+        "That dizziness is a normal daily change that never needs attention",
+        "That she needs more salty food to raise her pressure higher",
+        "That the very high pressure is affecting her brain and she needs urgent medical care"
+      ],
+      "a": 4,
+      "tip": "Dizziness or feeling light-headed can be a warning sign that blood pressure is very high.",
+      "eli5": "Like feeling wobbly on a fast-spinning merry-go-round, dizziness with very high pressure means the brain is under strain and needs help fast."
+    },
+    {
+      "q": "Andre has very high blood pressure and notices new shortness of breath doing easy tasks like getting dressed. Why is this a warning sign?",
+      "o": [
+        "Because shortness of breath always means blood pressure is too low",
+        "Because allergies are the only cause of breathing trouble in adults",
+        "Because very high pressure can strain the heart and lungs, making breathing difficult and needing urgent care",
+        "Because breathing faster cures high blood pressure without treatment"
+      ],
+      "a": 3,
+      "tip": "Shortness of breath can be a warning sign that very high blood pressure is straining the heart and lungs.",
+      "eli5": "Like a pump struggling to push water through a narrow hose, the heart and lungs struggle when pressure is very high, leaving you out of breath."
+    },
+    {
+      "q": "Nina has very high blood pressure and develops new pressure, tightness, or discomfort in the chest. What does this symptom mean and what should she do?",
+      "o": [
+        "It may mean the heart is strained by very high pressure, so she should get emergency medical help right away",
+        "It means her blood pressure is improving, so she should go for a hard run",
+        "It is a normal sign of healthy blood flow, so she should wait several weeks",
+        "It means she should drink coffee and recheck next month"
+      ],
+      "a": 1,
+      "tip": "Chest discomfort with very high blood pressure can signal heart strain and needs immediate medical attention.",
+      "eli5": "Like an engine overheating and knocking under too much load, chest discomfort means the heart is overloaded and needs emergency help now."
+    },
+    {
+      "q": "What is meant by a hypertensive crisis?",
+      "o": [
+        "Blood pressure that is a little above normal and can wait until the next yearly checkup",
+        "Blood pressure that rises briefly with exercise or stress and then returns to normal",
+        "A sudden, very high rise with systolic pressure higher than 180 that needs immediate medical care",
+        "Blood pressure that is lower than normal and causes tiredness"
+      ],
+      "a": 3,
+      "tip": "A hypertensive crisis involves systolic pressure higher than 180 and needs immediate medical attention.",
+      "eli5": "Like a pot boiling over on the stove, it is far past a simmer and needs help right away."
+    },
+    {
+      "q": "How is a hypertensive crisis different from Stage 1 or Stage 2 hypertension that is managed over time?",
+      "o": [
+        "Stage 1 and Stage 2 are emergencies, while a crisis can wait for a routine visit",
+        "A crisis is a sudden severe rise well above 180 that needs emergency care, while Stage 1 and Stage 2 are managed with daily habits and regular visits",
+        "A crisis means blood pressure is normal, while Stage 1 and Stage 2 mean it is high",
+        "There is no difference; all three mean the same level of danger"
+      ],
+      "a": 2,
+      "tip": "Stage 1 and Stage 2 hypertension are managed long-term, while a crisis over 180 is an emergency.",
+      "eli5": "Like a slow leak versus a burst pipe, one needs steady repairs and the other needs an emergency plumber now."
+    },
+    {
+      "q": "Sam checks his blood pressure at home and gets 186/122 mm Hg twice. He feels fine with no headache, chest pain, or vision change. What should he do?",
+      "o": [
+        "Ignore it because feeling fine means there is no danger",
+        "Do hard exercise to sweat it out and bring the numbers down",
+        "Wait a few weeks and mention it only if he remembers at a routine visit",
+        "Get immediate medical help right away even though he has no symptoms"
+      ],
+      "a": 4,
+      "tip": "A systolic reading higher than 180 needs immediate medical attention even without symptoms.",
+      "eli5": "Like a smoke alarm going off with no flames seen, a very high number alone is still a warning to get help."
+    },
+    {
+      "q": "A person is thought to have a hypertensive crisis with systolic pressure well above 180. Which action is unsafe and should be avoided?",
+      "o": [
+        "Waiting until morning to see if the very high numbers go away on their own",
+        "Calling emergency services right away for help",
+        "Having the person rest and avoid strenuous activity while waiting for help",
+        "Sharing the recent blood pressure numbers and symptoms with the medical team"
+      ],
+      "a": 1,
+      "tip": "A suspected hypertensive crisis should never be ignored or left to wait until later.",
+      "eli5": "Like seeing a fire and waiting until tomorrow to call, delaying care can let harm grow."
+    },
+    {
+      "q": "During a period of very high blood pressure with systolic well above 180, an adult suddenly feels dizzy and light-headed. What does this new symptom most likely mean?",
+      "o": [
+        "It proves the cuff was on the wrong arm and the reading was false",
+        "It means the person should eat a salty snack and keep working",
+        "It may be a warning that the very high pressure is affecting the brain and needs emergency care",
+        "It is a normal sign that blood pressure treatment is working well"
+      ],
+      "a": 3,
+      "tip": "Dizziness or feeling light-headed can be a warning sign of very high blood pressure affecting the brain.",
+      "eli5": "Like lights flickering when too much power surges, dizziness can mean the brain is under strain."
+    },
+    {
+      "q": "Very high pressure in a hypertensive crisis can suddenly injure vital organs. Which 2 organs are at risk of serious injury in this emergency? (Choose 2)",
+      "o": [
+        "Stomach",
+        "Brain",
+        "Bladder",
+        "Heart"
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "tip": "Dangerously high pressure can quickly injure organs such as the brain and heart.",
+      "eli5": "Like too much water pressure bursting important pipes, a crisis can hurt the body's most important parts."
+    },
+    {
+      "q": "Years of uncontrolled high blood pressure can lead to atrial fibrillation, which is a fast and irregular heartbeat. How does high blood pressure cause this rhythm problem?",
+      "o": [
+        "It makes blood too thin, so the heart beats unevenly to keep blood flowing.",
+        "It forces the heart to work harder, stretching the upper chambers and disturbing the heart's electrical signals.",
+        "It lowers the heart rate too much, so the heart skips beats to catch up.",
+        "It relaxes the heart muscle too much, so the heartbeat becomes weak and irregular."
+      ],
+      "a": 2,
+      "tip": "Long-term high pressure strains and stretches heart tissue, which can disrupt normal electrical rhythm.",
+      "eli5": "Like stretching an old rubber band until it wobbles, a strained heart can lose its steady beat."
+    },
+    {
+      "q": "Rosa has long-term high blood pressure with narrowed heart vessels and a thickened heart muscle. Why does she now feel chest tightness or pressure when she hurries uphill but feels better with rest?",
+      "o": [
+        "Exercise makes blood pressure drop too low, so the chest hurts until she rests.",
+        "Her lungs fill with extra air during exercise, which presses on the chest.",
+        "Her stomach makes extra acid when she moves fast, which feels like chest pressure.",
+        "Her thickened heart needs more oxygen during effort, but narrowed vessels cannot deliver enough."
+      ],
+      "a": 4,
+      "tip": "Narrowed coronary vessels plus a thicker heart muscle create an oxygen shortage during exertion, felt as angina.",
+      "eli5": "Like a crowded straw that cannot carry enough drink on a hot day, tight vessels cannot feed a hard-working heart."
+    },
+    {
+      "q": "Besides a major stroke, how can years of uncontrolled high blood pressure harm thinking and memory?",
+      "o": [
+        "It damages tiny brain vessels over time, reducing blood flow and causing vascular memory problems.",
+        "It makes the skull thicker, which squeezes the brain and improves memory.",
+        "It increases sleep so much that the brain forgets things from lack of use.",
+        "It only affects muscles, so thinking and memory stay completely safe."
+      ],
+      "a": 1,
+      "tip": "Chronic hypertension injures small brain vessels, which can impair blood flow and thinking ability.",
+      "eli5": "Like clogged tiny pipes watering a garden, poor flow to the brain makes it harder to grow and keep memories."
+    },
+    {
+      "q": "James has high blood pressure and suddenly has face drooping and slurred speech for 5 minutes, then feels normal. Doctors call this a TIA or mini-stroke. What does this event mean?",
+      "o": [
+        "It is harmless tiredness that never relates to future stroke risk.",
+        "It is always low blood sugar, so stroke care is not needed.",
+        "It is a temporary brain blood-flow blockage and a warning that a major stroke may follow soon.",
+        "It is proof that his blood pressure is now cured and vessels are healed."
+      ],
+      "a": 3,
+      "tip": "A TIA is a brief blockage with stroke-like symptoms that signals high risk of a coming stroke.",
+      "eli5": "Like a short flicker of lights before a blackout, a mini-stroke warns a bigger problem may be coming."
+    },
+    {
+      "q": "For a stroke caused by high blood pressure, why do doctors say time matters and treatment must start very quickly?",
+      "o": [
+        "Brain cells begin to die within minutes without normal blood flow, so delay causes more lasting injury.",
+        "Waiting allows blood pressure to fix the blocked vessel by itself.",
+        "Stroke damage always reverses on its own after a few hours without care.",
+        "Fast care is only for comfort and does not change brain recovery."
+      ],
+      "a": 1,
+      "tip": "During a stroke, millions of brain cells can be lost each minute without blood flow.",
+      "eli5": "Like plants wilting fast without water on a hot day, brain cells suffer quickly without blood."
+    },
+    {
+      "q": "Why does keeping blood pressure below 130/80 over many years lower the chance of both heart attack and stroke?",
+      "o": [
+        "Lower pressure removes all cholesterol from the body in a few days.",
+        "Lower pressure makes blood vessels invisible to damage.",
+        "It only helps kidney pain and does not affect the heart or brain.",
+        "Less pounding force means less injury to artery walls, less plaque buildup, and less risk of blockage or bursting."
+      ],
+      "a": 4,
+      "tip": "Controlling pressure below 130/80 reduces long-term strain and vessel injury that lead to heart attack and stroke.",
+      "eli5": "Like turning down water pressure so pipes last longer, gentler blood flow protects vessels for years."
+    },
+    {
+      "q": "A doctor orders ambulatory monitoring, where you wear an automatic cuff for 24 hours that measures blood pressure every 20 to 30 minutes, even during sleep. What is the main purpose of this test?",
+      "o": [
+        "To quickly cure high blood pressure in one day",
+        "To record the daytime and nighttime pattern to help confirm diagnosis and guide treatment",
+        "To replace the need for healthy habits like exercise",
+        "To check blood pressure only when you feel dizzy"
+      ],
+      "a": 2,
+      "tip": "Ambulatory monitoring records blood pressure over 24 hours, including sleep, to confirm diagnosis.",
+      "eli5": "Like taking photos all day instead of one selfie, it shows the full story of your pressure day and night."
+    },
+    {
+      "q": "Ahmed's blood pressure is 118/76 at the clinic but averages about 138/88 when measured correctly at home for a week. Doctors call this masked hypertension. What does it mean?",
+      "o": [
+        "The home monitor is always wrong and should be thrown away",
+        "The clinic reading proves his blood pressure is always normal",
+        "He has white-coat effect and his home readings are too low",
+        "His usual pressure outside the clinic is high even though the clinic reading was normal, so it needs follow-up"
+      ],
+      "a": 4,
+      "tip": "Masked hypertension means clinic readings look normal but out-of-office readings are consistently high.",
+      "eli5": "Like a student who is quiet in class but loud at home, the problem is hidden during the visit but still real."
+    },
+    {
+      "q": "At a first visit the left arm reads 122/78 and the right arm reads 142/86 when both are measured correctly. What is usually recommended for future diagnosis and monitoring?",
+      "o": [
+        "Tell the doctor and generally use the higher-reading arm for future comparisons",
+        "Average the two arms together every time and only record that average",
+        "Always use the left arm because most people are right-handed",
+        "Pick a different arm at random each time you measure"
+      ],
+      "a": 1,
+      "tip": "When arms differ, the higher-reading arm is generally used for future measurements.",
+      "eli5": "Like using the tighter shoe size to pick shoes, you follow the higher side so you do not miss the problem."
+    },
+    {
+      "q": "For home monitoring a doctor advises measuring at about the same times each day, such as morning and evening after a few minutes of rest. Why does keeping the same routine matter?",
+      "o": [
+        "It makes blood pressure always read as normal",
+        "It saves the battery in the home monitor",
+        "It makes readings comparable over time so trends can be seen clearly",
+        "It cures high blood pressure without other treatment"
+      ],
+      "a": 3,
+      "tip": "Measuring at the same times under the same rest conditions makes readings comparable for monitoring.",
+      "eli5": "Like weighing yourself at the same time each morning, same conditions let you see the real change."
+    },
+    {
+      "q": "When using an upper-arm cuff, you are asked to roll up your sleeve so the cuff is on bare skin, not over a thick sweater. Why?",
+      "o": [
+        "Fabric under the cuff permanently lowers blood pressure",
+        "Thick clothing under the cuff can make the result inaccurate, often falsely high",
+        "Bare skin is only requested to keep you warm during the visit",
+        "Cloth will permanently break the blood pressure machine"
+      ],
+      "a": 2,
+      "tip": "The cuff should be on bare skin because thick clothing interferes with an accurate measurement.",
+      "eli5": "Like measuring your waist over a puffy coat, extra layers mess up the number."
+    },
+    {
+      "q": "Karen feels fine but gets one unexpected home reading of 154/96 right after rushing around. What is the best next step for good monitoring?",
+      "o": [
+        "Call an ambulance for any single high reading with no other symptoms",
+        "Stop checking blood pressure because one high reading proves the monitor is broken",
+        "Keep moving and take 10 readings in a row while talking and record the highest one",
+        "Sit quietly for a few minutes, retake it calmly, write down the numbers with date and time, and share the log as instructed"
+      ],
+      "a": 4,
+      "tip": "A single high reading should be rechecked after rest and tracked over time rather than used alone for diagnosis.",
+      "eli5": "Like re-reading a blurry price tag after standing still, one rushed number needs a calm second look."
+    },
+    {
+      "q": "Why does the DASH eating pattern emphasize potassium-rich fruits, vegetables, and beans, such as bananas, oranges, spinach, and lentils?",
+      "o": [
+        "Potassium makes food taste salty so you do not need to chew as much",
+        "Potassium mainly adds extra calories to give you energy for exercise",
+        "Potassium helps the body balance the effects of sodium and supports healthy blood pressure",
+        "Potassium makes artery walls stiffer so they can resist blood flow"
+      ],
+      "a": 3,
+      "tip": "DASH is rich in potassium from fruits, vegetables, and beans, which helps counterbalance sodium to support healthy blood pressure.",
+      "eli5": "Think like a sponge soaking up a spill — potassium helps mop up some of sodium's pressure-raising effect."
+    },
+    {
+      "q": "DASH recommends fat-free or low-fat milk and yogurt instead of whole milk, regular cheese, and cream. Why?",
+      "o": [
+        "To get calcium and protein with much less saturated fat",
+        "Because low-fat dairy has more sodium to make food taste better",
+        "Because low-fat dairy has much more added sugar for quick energy",
+        "Because calcium in any dairy raises blood pressure and must be avoided"
+      ],
+      "a": 1,
+      "tip": "DASH includes low-fat dairy to provide calcium and protein without the extra saturated fat of full-fat dairy.",
+      "eli5": "Like choosing a light backpack over a heavy one — you still carry what you need, just without the extra weight."
+    },
+    {
+      "q": "For protein, how does DASH suggest using fish, skinless chicken or turkey, beans, and unsalted nuts compared with fatty beef, bacon, and sausage?",
+      "o": [
+        "Eat bacon, sausage, and fatty beef every day and avoid beans and fish",
+        "Avoid all protein foods because protein always raises blood pressure",
+        "Eat only red meat and remove fish, poultry, beans, and nuts completely",
+        "Choose fish, skinless poultry, beans, and unsalted nuts often and limit fatty red and processed meats"
+      ],
+      "a": 4,
+      "tip": "DASH favors lean and plant proteins often and limits fatty red and processed meats high in sodium and saturated fat.",
+      "eli5": "Like picking a clean-burning fuel for a car — lean proteins run cleaner than greasy, salty meats."
+    },
+    {
+      "q": "Why does DASH favor whole grains like oatmeal, brown rice, and 100% whole-wheat bread over sugary cereals, doughnuts, and pastries?",
+      "o": [
+        "Whole grains have more salt to preserve the food longer",
+        "Whole grains provide more fiber and nutrients with less added sugar and unhealthy fat",
+        "Whole grains have no calories so you can eat unlimited amounts",
+        "Refined sweets lower blood pressure because sugar relaxes blood vessels"
+      ],
+      "a": 2,
+      "tip": "DASH prefers whole grains because they supply fiber and nutrients without the added sugars and unhealthy fats in pastries and sugary cereals.",
+      "eli5": "Like choosing a whole apple over apple candy — same idea, but one comes with good fiber and less sugary coating."
+    },
+    {
+      "q": "Miguel stopped adding salt at the table and says he now fully follows DASH. What is missing from his understanding?",
+      "o": [
+        "He should add extra salt when cooking to make DASH work",
+        "DASH only cares about pepper and spices, not about overall foods",
+        "DASH is a whole eating pattern of fruits, vegetables, whole grains, lean protein, and low-fat dairy with limits on sodium, unhealthy fats, and added sugars, not just table salt",
+        "DASH means avoiding all fruits and vegetables to cut natural sugar"
+      ],
+      "a": 3,
+      "tip": "DASH is a complete eating pattern, not just skipping table salt.",
+      "eli5": "Like cleaning only one corner of a messy room and calling the whole house clean — DASH tidies the whole plate, not just the salt shaker."
+    }
+  ]
+}
