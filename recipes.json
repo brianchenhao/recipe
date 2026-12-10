@@ -12992,6 +12992,42 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "understanding-high-blood-pressure",
+      "section": "questions",
+      "title": "Understanding High Blood Pressure",
+      "author": "",
+      "cat": "Health & Medicine",
+      "tags": [
+        "Hypertension",
+        "Blood Pressure",
+        "Heart Health",
+        "Healthy Lifestyle"
+      ],
+      "img": "",
+      "poster": "",
+      "quiz": "quizzes/understanding-high-blood-pressure.json",
+      "questionCount": 150,
+      "ill": "ill-bowl",
+      "badge": "New",
+      "featured": false,
+      "desc": "This quiz covers what high blood pressure is and how it is classified and measured in adults. It also explores causes, risk factors, symptoms, complications, and heart-healthy lifestyle habits for prevention and management.",
+      "lede": "",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
