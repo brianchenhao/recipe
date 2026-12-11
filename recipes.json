@@ -13028,6 +13028,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "kombucha-second-fermentation-f2-flavoring",
+      "title": "Kombucha Second Fermentation (F2) Flavoring",
+      "author": "",
+      "cat": "Drinks",
+      "tags": [
+        "homemade",
+        "kombucha",
+        "fruit",
+        "fermented"
+      ],
+      "img": "images/kombucha-second-fermentation-f2-flavoring-card.jpg",
+      "poster": "images/kombucha-second-fermentation-f2-flavoring.jpg",
+      "ill": "ill-drink",
+      "badge": "New",
+      "featured": false,
+      "desc": "Fizzy fruit-flavored kombucha made by second fermentation with fresh fruits and herbs.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
