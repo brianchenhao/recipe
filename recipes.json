@@ -13061,6 +13061,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "doubles",
+      "title": "Doubles",
+      "author": "",
+      "cat": "Bread & Pau",
+      "tags": [
+        "Trinidadian",
+        "chickpeas",
+        "fried",
+        "street food"
+      ],
+      "img": "images/doubles-card.jpg",
+      "poster": "images/doubles.jpg",
+      "ill": "ill-bread",
+      "badge": "New",
+      "featured": false,
+      "desc": "Fried flatbreads filled with curried chickpeas topped with tamarind sauce and relish.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "~ 1 hour",
+      "yield": "Makes 10-12 baras (10-12 doubles)",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
