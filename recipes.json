@@ -13094,6 +13094,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "pholourie",
+      "title": "Pholourie",
+      "author": "",
+      "cat": "Sides & Sauces",
+      "tags": [
+        "Trinidadian",
+        "split pea",
+        "deep-fried",
+        "snack"
+      ],
+      "img": "images/pholourie-card.jpg",
+      "poster": "images/pholourie.jpg",
+      "ill": "ill-pan",
+      "badge": "New",
+      "featured": false,
+      "desc": "Crispy deep-fried split pea fritters, soft and airy inside, served with chutney.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes ~ 20-24 Pieces",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
