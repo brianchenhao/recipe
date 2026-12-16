@@ -13127,6 +13127,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "kombucha-tea-recipe",
+      "title": "Kombucha Tea Recipe",
+      "author": "",
+      "cat": "Drinks",
+      "tags": [
+        "homemade",
+        "tea",
+        "fermented",
+        "probiotic"
+      ],
+      "img": "images/kombucha-tea-recipe-card.jpg",
+      "poster": "images/kombucha-tea-recipe.jpg",
+      "ill": "ill-drink",
+      "badge": "New",
+      "featured": false,
+      "desc": "Small-batch fizzy fermented tea made with just one tea bag.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Makes about 1 L / 4 cups",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
