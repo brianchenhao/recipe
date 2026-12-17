@@ -15,14 +15,14 @@
 // Uses Muse Spark through OpenRouter (OpenAI-compatible). The model is an
 // env var so the private tier can be swapped in without a code change:
 //   MUSE_MODEL=meta/muse-spark-1.3              (prompts not used for training)
-//   MUSE_MODEL=meta/muse-spark-1.3-contributor  (cheaper; Meta may train on it)
+//   MUSE_MODEL=meta/muse-ember-1.1              (default since 2026-12-17: Meta stopped serving spark-1.3-contributor)
 
 import { json, readJsonBody, requireSession } from './_lib.js';
 import { sectionOf, categoriesFor, defaultCategory } from './_sections.js';
 import { explain, extractJson } from './_reader.js';
 
 const ENDPOINT = 'https://openrouter.ai/api/v1/chat/completions';
-const DEFAULT_MODEL = 'meta/muse-spark-1.3-contributor';
+const DEFAULT_MODEL = 'meta/muse-ember-1.1';
 
 // Recipe categories come from the shared list, so they cannot drift from
 // what recipe-save.js accepts.

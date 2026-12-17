@@ -6,10 +6,10 @@
 // The model is an env var so the private tier can be swapped in without a
 // code change:
 //   MUSE_MODEL=meta/muse-spark-1.3              (prompts not used for training)
-//   MUSE_MODEL=meta/muse-spark-1.3-contributor  (cheaper; Meta may train on it)
+//   MUSE_MODEL=meta/muse-ember-1.1              (default since 2026-12-17: Meta stopped serving spark-1.3-contributor)
 
 export const ENDPOINT = 'https://openrouter.ai/api/v1/chat/completions';
-export const DEFAULT_MODEL = 'meta/muse-spark-1.3-contributor';
+export const DEFAULT_MODEL = 'meta/muse-ember-1.1';
 
 export function readerModel() {
   return process.env.MUSE_MODEL || DEFAULT_MODEL;
