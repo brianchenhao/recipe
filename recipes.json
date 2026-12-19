@@ -13226,6 +13226,40 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "pepperoni-grigliate",
+      "title": "Pepperoni Grigliate",
+      "author": "",
+      "cat": "Sides & Sauces",
+      "tags": [
+        "Italian",
+        "Bell Peppers",
+        "Grilled",
+        "Marinated",
+        "Antipasto"
+      ],
+      "img": "images/pepperoni-grigliate-card.jpg",
+      "poster": "images/pepperoni-grigliate.jpg",
+      "ill": "ill-grill",
+      "badge": "New",
+      "featured": false,
+      "desc": "A classic Italian antipasto of grilled bell peppers marinated in olive oil, garlic, and herbs.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "≈ 40 minutes",
+      "yield": "Serves 4",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
