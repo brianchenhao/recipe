@@ -13260,6 +13260,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "fish-scale-collagen-jelly-chinese-style",
+      "title": "Fish Scale Collagen Jelly (Chinese Style)",
+      "author": "",
+      "cat": "Dessert",
+      "tags": [
+        "Chinese",
+        "Fish Scales",
+        "Collagen Jelly",
+        "Simmered"
+      ],
+      "img": "images/fish-scale-collagen-jelly-chinese-style-card.jpg",
+      "poster": "images/fish-scale-collagen-jelly-chinese-style.jpg",
+      "ill": "ill-bowl",
+      "badge": "New",
+      "featured": false,
+      "desc": "A traditional Chinese dessert jelly made by simmering fish scales to extract natural collagen, sweetened and served chilled.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "≈ 6-8 Servings",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
