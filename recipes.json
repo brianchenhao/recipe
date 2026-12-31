@@ -13394,6 +13394,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "soothing-winter-melon-monk-fruit-throat-drink",
+      "title": "Soothing Winter Melon & Monk Fruit Throat Drink",
+      "author": "",
+      "cat": "Drinks",
+      "tags": [
+        "Chinese herbal",
+        "winter melon",
+        "monk fruit",
+        "simmered"
+      ],
+      "img": "images/soothing-winter-melon-monk-fruit-throat-drink-card.jpg",
+      "poster": "images/soothing-winter-melon-monk-fruit-throat-drink.jpg",
+      "ill": "ill-drink",
+      "badge": "New",
+      "featured": false,
+      "desc": "A light, cooling herbal drink simmered with winter melon and monk fruit to soothe a sore throat.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
