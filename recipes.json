@@ -13361,6 +13361,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "fresh-white-radish-cough-throat-drink",
+      "title": "Fresh White Radish Cough & Throat Drink",
+      "author": "",
+      "cat": "Drinks",
+      "tags": [
+        "Asian",
+        "white radish",
+        "honey",
+        "simmered"
+      ],
+      "img": "images/fresh-white-radish-cough-throat-drink-card.jpg",
+      "poster": "images/fresh-white-radish-cough-throat-drink.jpg",
+      "ill": "ill-drink",
+      "badge": "New",
+      "featured": false,
+      "desc": "A soothing simmered fresh white radish drink with optional honey, pear, and ginger for throat and cough relief.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
