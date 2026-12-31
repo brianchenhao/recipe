@@ -13327,6 +13327,40 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "aged-black-radish",
+      "title": "Aged Black Radish",
+      "author": "",
+      "cat": "Pickles",
+      "tags": [
+        "Traditional",
+        "Daikon Radish",
+        "Salted",
+        "Sun-Dried",
+        "Aged"
+      ],
+      "img": "images/aged-black-radish-card.jpg",
+      "poster": "images/aged-black-radish.jpg",
+      "ill": "ill-jar",
+      "badge": "New",
+      "featured": false,
+      "desc": "Salted daikon strips sun-dried then aged for years until pitch black, umami-rich and long-lasting.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
