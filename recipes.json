@@ -13427,6 +13427,39 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "snow-fungus-and-papaya-soup",
+      "title": "Snow Fungus and Papaya Soup",
+      "author": "",
+      "cat": "Dessert",
+      "tags": [
+        "Chinese",
+        "Papaya",
+        "Snow Fungus",
+        "Simmered"
+      ],
+      "img": "images/snow-fungus-and-papaya-soup-card.jpg",
+      "poster": "images/snow-fungus-and-papaya-soup.jpg",
+      "ill": "ill-bowl",
+      "badge": "New",
+      "featured": false,
+      "desc": "A nourishing sweet soup of simmered snow fungus and ripe papaya with goji berries and rock sugar.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Serves 4",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
