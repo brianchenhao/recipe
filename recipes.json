@@ -13460,6 +13460,40 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "napoleon-layer-cake",
+      "title": "Napoleon Layer Cake",
+      "author": "",
+      "cat": "Cake",
+      "tags": [
+        "Russian",
+        "Puff Pastry",
+        "Vanilla Custard",
+        "Baked",
+        "Chilled"
+      ],
+      "img": "images/napoleon-layer-cake-card.jpg",
+      "poster": "images/napoleon-layer-cake.jpg",
+      "ill": "ill-cake",
+      "badge": "New",
+      "featured": false,
+      "desc": "Classic Russian Napoleon cake of thin baked puff pastry layers with vanilla custard, chilled until tender.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "10-12 servings",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
