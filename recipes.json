@@ -13426,6 +13426,40 @@
       "tips": [],
       "cooksNote": "",
       "nutrition": {}
+    },
+    {
+      "id": "creamy-taro-pearl-barley-dessert-soup",
+      "title": "Creamy Taro & Pearl Barley Dessert Soup",
+      "author": "",
+      "cat": "Dessert",
+      "tags": [
+        "Chinese",
+        "Taro",
+        "Pearl Barley",
+        "Coconut Milk",
+        "Simmered"
+      ],
+      "img": "images/creamy-taro-pearl-barley-dessert-soup-card.jpg",
+      "poster": "images/creamy-taro-pearl-barley-dessert-soup.jpg",
+      "ill": "ill-bowl",
+      "badge": "New",
+      "featured": false,
+      "desc": "Creamy taro and pearl barley simmered with pandan, rock sugar and coconut milk into a comforting sweet dessert soup.",
+      "lede": "The whole recipe is in the picture — tap it to zoom in.",
+      "level": "",
+      "prep": "",
+      "cook": "",
+      "active": "",
+      "total": "",
+      "yield": "Serves 4",
+      "serves": 0,
+      "rating": 0,
+      "reviews": 0,
+      "ingredientGroups": [],
+      "steps": [],
+      "tips": [],
+      "cooksNote": "",
+      "nutrition": {}
     }
   ]
 }
